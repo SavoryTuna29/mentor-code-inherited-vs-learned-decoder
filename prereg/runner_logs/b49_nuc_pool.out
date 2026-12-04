@@ -1,0 +1,77 @@
+00:42:12 remote pool start: 36 jobs 
+00:42:15 checkout sync nucbox 851e6030 want 851e6030 OK
+00:42:15 start e1k_eI_L240_b49_0 cpu on nucbox (free 10.5 GB) commit 851e6030  threads=1
+00:43:46 start e1k_eI_L240_b49_1 cpu on nucbox (free 10.5 GB) commit 851e6030  threads=1
+00:45:18 start e1k_eI_L240_b49_2 cpu on nucbox (free 10.5 GB) commit 851e6030  threads=1
+00:46:50 start e1k_eIc_L240_b49_0 cpu on nucbox (free 10.5 GB) commit 851e6030  threads=1
+00:53:14 done e1k_eI_L240_b49_0 on nucbox 11.0 min
+00:53:16 checkout sync nucbox 0b1b5408 want 0b1b5408 OK
+00:53:16 start e1k_eIc_L240_b49_1 cpu on nucbox (free 10.5 GB) commit 0b1b5408  threads=1
+00:56:29 done e1k_eI_L240_b49_1 on nucbox 12.7 min
+00:56:30 start e1k_eIc_L240_b49_2 cpu on nucbox (free 10.4 GB) commit 0b1b5408  threads=1
+00:58:12 done e1k_eI_L240_b49_2 on nucbox 12.9 min
+00:58:13 start e1k_eL_L240_b49_0 cpu on nucbox (free 10.4 GB) commit 0b1b5408  threads=1
+00:59:24 done e1k_eIc_L240_b49_0 on nucbox 12.6 min
+00:59:46 start e1k_eL_L240_b49_1 cpu on nucbox (free 10.5 GB) commit 0b1b5408  threads=1
+01:06:09 done e1k_eIc_L240_b49_1 on nucbox 12.9 min
+01:06:10 start e1k_eL_L240_b49_2 cpu on nucbox (free 10.5 GB) commit 0b1b5408  threads=1
+01:08:43 done e1k_eIc_L240_b49_2 on nucbox 12.2 min
+01:08:44 start e1k_eLc_L240_b49_0 cpu on nucbox (free 10.5 GB) commit 0b1b5408  threads=1
+01:12:17 done e1k_eL_L240_b49_0 on nucbox 14.1 min
+01:12:18 start e1k_eLc_L240_b49_1 cpu on nucbox (free 10.5 GB) commit 0b1b5408  threads=1
+01:13:49 done e1k_eL_L240_b49_1 on nucbox 14.1 min
+01:13:51 start e1k_eLc_L240_b49_2 cpu on nucbox (free 10.4 GB) commit 0b1b5408  threads=1
+01:19:44 done e1k_eL_L240_b49_2 on nucbox 13.6 min
+01:19:45 start e1k_fL_L240_b49_0 cpu on nucbox (free 10.4 GB) commit 0b1b5408  threads=1
+01:22:28 done e1k_eLc_L240_b49_0 on nucbox 13.7 min
+01:22:28 start e1k_fL_L240_b49_1 cpu on nucbox (free 10.5 GB) commit 0b1b5408  threads=1
+01:26:01 done e1k_eLc_L240_b49_1 on nucbox 13.7 min
+01:26:04 checkout sync nucbox 4effaeb2 want 4effaeb2 OK
+01:26:04 start e1k_fL_L240_b49_2 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+01:27:26 done e1k_eLc_L240_b49_2 on nucbox 13.6 min
+01:27:37 start e1k_n0_L240_b49_0 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+01:33:31 done e1k_fL_L240_b49_0 on nucbox 13.8 min
+01:33:32 start e1k_n0_L240_b49_1 cpu on nucbox (free 10.3 GB) commit 4effaeb2  threads=1
+01:36:14 done e1k_fL_L240_b49_1 on nucbox 13.8 min
+01:36:15 start e1k_n0_L240_b49_2 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+01:36:46 done e1k_n0_L240_b49_0 on nucbox 9.2 min
+01:37:48 start e1k_eI_L320_b49_0 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+01:39:19 done e1k_fL_L240_b49_2 on nucbox 13.3 min
+01:39:21 start e1k_eI_L320_b49_1 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+01:42:43 done e1k_n0_L240_b49_1 on nucbox 9.2 min
+01:42:44 start e1k_eI_L320_b49_2 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+01:44:56 done e1k_n0_L240_b49_2 on nucbox 8.7 min
+01:44:57 start e1k_eIc_L320_b49_0 cpu on nucbox (free 10.5 GB) commit 4effaeb2  threads=1
+01:54:23 done e1k_eI_L320_b49_0 on nucbox 16.6 min
+01:54:23 start e1k_eIc_L320_b49_1 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+01:56:16 done e1k_eI_L320_b49_1 on nucbox 16.9 min
+01:56:16 start e1k_eIc_L320_b49_2 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+01:59:29 done e1k_eI_L320_b49_2 on nucbox 16.7 min
+01:59:30 start e1k_eL_L320_b49_0 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+02:01:22 done e1k_eIc_L320_b49_0 on nucbox 16.4 min
+02:01:23 start e1k_eL_L320_b49_1 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+02:10:59 done e1k_eIc_L320_b49_1 on nucbox 16.6 min
+02:10:59 start e1k_eL_L320_b49_2 cpu on nucbox (free 10.5 GB) commit 4effaeb2  threads=1
+02:13:32 done e1k_eIc_L320_b49_2 on nucbox 17.3 min
+02:13:33 start e1k_eLc_L320_b49_0 cpu on nucbox (free 10.5 GB) commit 4effaeb2  threads=1
+02:18:16 done e1k_eL_L320_b49_0 on nucbox 18.8 min
+02:18:17 start e1k_eLc_L320_b49_1 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+02:19:59 done e1k_eL_L320_b49_1 on nucbox 18.6 min
+02:20:00 start e1k_eLc_L320_b49_2 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+02:29:27 done e1k_eL_L320_b49_2 on nucbox 18.5 min
+02:29:28 start e1k_fL_L320_b49_0 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+02:31:30 done e1k_eLc_L320_b49_0 on nucbox 18.0 min
+02:31:31 start e1k_fL_L320_b49_1 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+02:36:54 done e1k_eLc_L320_b49_1 on nucbox 18.6 min
+02:36:55 start e1k_fL_L320_b49_2 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+02:38:27 done e1k_eLc_L320_b49_2 on nucbox 18.4 min
+02:38:28 start e1k_n0_L320_b49_0 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+02:47:23 done e1k_fL_L320_b49_0 on nucbox 17.9 min
+02:47:25 start e1k_n0_L320_b49_1 cpu on nucbox (free 10.5 GB) commit 4effaeb2  threads=1
+02:49:16 done e1k_fL_L320_b49_1 on nucbox 17.8 min
+02:49:17 start e1k_n0_L320_b49_2 cpu on nucbox (free 10.4 GB) commit 4effaeb2  threads=1
+02:50:50 done e1k_n0_L320_b49_0 on nucbox 12.4 min
+02:54:32 done e1k_fL_L320_b49_2 on nucbox 17.6 min
+02:58:46 done e1k_n0_L320_b49_1 on nucbox 11.4 min
+02:58:57 done e1k_n0_L320_b49_2 on nucbox 9.7 min
+02:59:07 ACCOUNT submitted 36 | completed 36 {'nucbox': 36} | failed 0 | missing 0

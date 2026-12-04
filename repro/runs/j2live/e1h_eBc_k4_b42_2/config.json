@@ -1,0 +1,32 @@
+{
+ "exp": "E1h",
+ "arm": "eBc",
+ "tags": [
+  "_b42s20",
+  "_b42s21",
+  "_b42s22",
+  "_b42s23",
+  "_b42s24",
+  "_b42s25",
+  "_b42s26",
+  "_b42s27",
+  "_b42s28",
+  "_b42s29"
+ ],
+ "gens": 400,
+ "code_crc32": 1264378944,
+ "consts": {
+  "SENDER": "evo",
+  "DEC": "B",
+  "KEY": 1,
+  "K": 4,
+  "S": 8,
+  "ETA": 0.02,
+  "DELTA_F": 0.5,
+  "TARGET": "own",
+  "SD_E": 0.05,
+  "SD_D": 0.02,
+  "CHANNEL": "per-trial mentor"
+ },
+ "minutes": 1.9
+}

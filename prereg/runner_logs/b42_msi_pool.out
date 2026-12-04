@@ -1,0 +1,134 @@
+17:41:56 remote pool start: 63 jobs 
+17:41:59 checkout sync msi a5aa9e49 want a5aa9e49 OK
+17:41:59 start e1h_eI_k8_b42_0 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:43:30 start e1h_eI_k8_b42_1 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:43:51 done e1h_eI_k8_b42_0 on msi 1.9 min
+17:45:02 start e1h_eI_k8_b42_2 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:45:23 done e1h_eI_k8_b42_1 on msi 1.9 min
+17:46:34 start e1h_eL_k8_b42_0 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:46:55 done e1h_eI_k8_b42_2 on msi 1.9 min
+17:48:06 start e1h_eL_k8_b42_1 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:48:37 done e1h_eL_k8_b42_0 on msi 2.0 min
+17:49:37 start e1h_eL_k8_b42_2 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:50:08 done e1h_eL_k8_b42_1 on msi 2.0 min
+17:51:09 start e1h_eB_k8_b42_0 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:51:40 done e1h_eL_k8_b42_2 on msi 2.0 min
+17:52:41 start e1h_eB_k8_b42_1 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:53:12 done e1h_eB_k8_b42_0 on msi 2.0 min
+17:54:13 start e1h_eB_k8_b42_2 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:54:44 done e1h_eB_k8_b42_1 on msi 2.0 min
+17:55:45 start e1h_eIc_k8_b42_0 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:56:16 done e1h_eB_k8_b42_2 on msi 2.0 min
+17:57:16 start e1h_eIc_k8_b42_1 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:57:38 done e1h_eIc_k8_b42_0 on msi 1.9 min
+17:58:49 start e1h_eIc_k8_b42_2 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+17:59:10 done e1h_eIc_k8_b42_1 on msi 1.9 min
+18:00:21 start e1h_eLc_k8_b42_0 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+18:00:42 done e1h_eIc_k8_b42_2 on msi 1.9 min
+18:01:53 start e1h_eLc_k8_b42_1 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+18:02:24 done e1h_eLc_k8_b42_0 on msi 2.1 min
+18:03:25 start e1h_eLc_k8_b42_2 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+18:03:56 done e1h_eLc_k8_b42_1 on msi 2.1 min
+18:04:57 start e1h_eBc_k8_b42_0 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+18:05:28 done e1h_eLc_k8_b42_2 on msi 2.1 min
+18:06:29 start e1h_eBc_k8_b42_1 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+18:07:00 done e1h_eBc_k8_b42_0 on msi 2.1 min
+18:08:01 start e1h_eBc_k8_b42_2 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+18:08:32 done e1h_eBc_k8_b42_1 on msi 2.0 min
+18:09:33 start e1h_fL_k8_b42_0 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+18:10:04 done e1h_eBc_k8_b42_2 on msi 2.1 min
+18:11:05 start e1h_fL_k8_b42_1 cpu on msi (free 9.8 GB) commit a5aa9e49  threads=1
+18:11:36 done e1h_fL_k8_b42_0 on msi 2.0 min
+18:12:38 checkout sync msi 0afcbdd4 want 0afcbdd4 OK
+18:12:38 start e1h_fL_k8_b42_2 cpu on msi (free 9.8 GB) commit 0afcbdd4  threads=1
+18:13:09 done e1h_fL_k8_b42_1 on msi 2.1 min
+18:14:12 checkout sync msi 0491bd84 want 0491bd84 OK
+18:14:12 start e1h_fF_k8_b42_0 cpu on msi (free 9.8 GB) commit 0491bd84  threads=1
+18:14:43 done e1h_fL_k8_b42_2 on msi 2.1 min
+18:15:44 start e1h_fF_k8_b42_1 cpu on msi (free 9.8 GB) commit 0491bd84  threads=1
+18:16:05 done e1h_fF_k8_b42_0 on msi 1.9 min
+18:17:16 start e1h_fF_k8_b42_2 cpu on msi (free 9.8 GB) commit 0491bd84  threads=1
+18:17:37 done e1h_fF_k8_b42_1 on msi 1.9 min
+18:18:47 start e1h_n0_k8_b42_0 cpu on msi (free 9.8 GB) commit 0491bd84  threads=1
+18:19:08 done e1h_fF_k8_b42_2 on msi 1.9 min
+18:20:10 done e1h_n0_k8_b42_0 on msi 1.4 min
+18:20:20 start e1h_n0_k8_b42_1 cpu on msi (free 9.8 GB) commit 0491bd84  threads=1
+18:21:41 done e1h_n0_k8_b42_1 on msi 1.4 min
+18:21:52 start e1h_n0_k8_b42_2 cpu on msi (free 9.8 GB) commit 0491bd84  threads=1
+18:23:13 done e1h_n0_k8_b42_2 on msi 1.4 min
+18:23:24 start e1h_eI_k4_b42_0 cpu on msi (free 9.8 GB) commit 0491bd84  threads=1
+18:24:57 checkout sync msi eecf959c want eecf959c OK
+18:24:57 start e1h_eI_k4_b42_1 cpu on msi (free 9.8 GB) commit eecf959c  threads=1
+18:25:18 done e1h_eI_k4_b42_0 on msi 1.9 min
+18:26:30 checkout sync msi 31f61765 want 31f61765 OK
+18:26:30 start e1h_eI_k4_b42_2 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:26:51 done e1h_eI_k4_b42_1 on msi 1.9 min
+18:28:02 start e1h_eL_k4_b42_0 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:28:23 done e1h_eI_k4_b42_2 on msi 1.9 min
+18:29:34 start e1h_eL_k4_b42_1 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:30:05 done e1h_eL_k4_b42_0 on msi 2.0 min
+18:31:06 start e1h_eL_k4_b42_2 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:31:37 done e1h_eL_k4_b42_1 on msi 2.0 min
+18:32:38 start e1h_eB_k4_b42_0 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:33:09 done e1h_eL_k4_b42_2 on msi 2.0 min
+18:34:09 start e1h_eB_k4_b42_1 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:34:41 done e1h_eB_k4_b42_0 on msi 2.0 min
+18:35:41 start e1h_eB_k4_b42_2 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:36:12 done e1h_eB_k4_b42_1 on msi 2.0 min
+18:37:13 start e1h_eIc_k4_b42_0 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:37:44 done e1h_eB_k4_b42_2 on msi 2.1 min
+18:38:45 start e1h_eIc_k4_b42_1 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:39:06 done e1h_eIc_k4_b42_0 on msi 1.9 min
+18:40:17 start e1h_eIc_k4_b42_2 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:40:38 done e1h_eIc_k4_b42_1 on msi 1.9 min
+18:41:49 start e1h_eLc_k4_b42_0 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:42:10 done e1h_eIc_k4_b42_2 on msi 1.9 min
+18:43:21 start e1h_eLc_k4_b42_1 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:43:52 done e1h_eLc_k4_b42_0 on msi 2.0 min
+18:44:52 start e1h_eLc_k4_b42_2 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:45:24 done e1h_eLc_k4_b42_1 on msi 2.0 min
+18:46:24 start e1h_eBc_k4_b42_0 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:46:55 done e1h_eLc_k4_b42_2 on msi 2.0 min
+18:47:56 start e1h_eBc_k4_b42_1 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:48:27 done e1h_eBc_k4_b42_0 on msi 2.0 min
+18:49:28 start e1h_eBc_k4_b42_2 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:49:59 done e1h_eBc_k4_b42_1 on msi 2.0 min
+18:51:00 start e1h_eI_k16_b42_0 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:51:31 done e1h_eBc_k4_b42_2 on msi 2.0 min
+18:52:32 start e1h_eI_k16_b42_1 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:52:53 done e1h_eI_k16_b42_0 on msi 1.9 min
+18:54:03 start e1h_eI_k16_b42_2 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:54:25 done e1h_eI_k16_b42_1 on msi 1.9 min
+18:55:35 start e1h_eL_k16_b42_0 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:55:56 done e1h_eI_k16_b42_2 on msi 1.9 min
+18:57:07 start e1h_eL_k16_b42_1 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:57:48 done e1h_eL_k16_b42_0 on msi 2.2 min
+18:58:39 start e1h_eL_k16_b42_2 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+18:59:10 done e1h_eL_k16_b42_1 on msi 2.0 min
+19:00:11 start e1h_eB_k16_b42_0 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+19:00:42 done e1h_eL_k16_b42_2 on msi 2.1 min
+19:01:43 start e1h_eB_k16_b42_1 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+19:02:14 done e1h_eB_k16_b42_0 on msi 2.1 min
+19:03:15 start e1h_eB_k16_b42_2 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+19:03:46 done e1h_eB_k16_b42_1 on msi 2.1 min
+19:04:47 start e1h_eIc_k16_b42_0 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+19:05:18 done e1h_eB_k16_b42_2 on msi 2.0 min
+19:06:19 start e1h_eIc_k16_b42_1 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+19:06:40 done e1h_eIc_k16_b42_0 on msi 1.9 min
+19:07:50 start e1h_eIc_k16_b42_2 cpu on msi (free 9.8 GB) commit 31f61765  threads=1
+19:08:11 done e1h_eIc_k16_b42_1 on msi 1.9 min
+19:09:24 checkout sync msi 94e8bb4a want 94e8bb4a OK
+19:09:24 start e1h_eLc_k16_b42_0 cpu on msi (free 9.8 GB) commit 94e8bb4a  threads=1
+19:09:55 done e1h_eIc_k16_b42_2 on msi 2.1 min
+19:10:56 start e1h_eLc_k16_b42_1 cpu on msi (free 9.8 GB) commit 94e8bb4a  threads=1
+19:11:27 done e1h_eLc_k16_b42_0 on msi 2.0 min
+19:12:27 start e1h_eLc_k16_b42_2 cpu on msi (free 9.8 GB) commit 94e8bb4a  threads=1
+19:12:59 done e1h_eLc_k16_b42_1 on msi 2.0 min
+19:13:59 start e1h_eBc_k16_b42_0 cpu on msi (free 9.8 GB) commit 94e8bb4a  threads=1
+19:14:30 done e1h_eLc_k16_b42_2 on msi 2.0 min
+19:15:31 start e1h_eBc_k16_b42_1 cpu on msi (free 9.8 GB) commit 94e8bb4a  threads=1
+19:16:14 done e1h_eBc_k16_b42_0 on msi 2.2 min
+19:17:05 start e1h_eBc_k16_b42_2 cpu on msi (free 9.8 GB) commit 94e8bb4a  threads=1
+19:17:36 done e1h_eBc_k16_b42_1 on msi 2.1 min
+19:19:07 done e1h_eBc_k16_b42_2 on msi 2.0 min
+19:19:17 ACCOUNT submitted 63 | completed 63 {'msi': 63} | failed 0 | missing 0

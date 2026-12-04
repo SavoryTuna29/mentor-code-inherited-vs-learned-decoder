@@ -1,0 +1,435 @@
+C.sha.e1b_ratchet.py.b42_mentor_decoder {"matches_registered": true, "match": "raw"}
+C.sha.e1b_ratchet.py.b46_life_length {"matches_registered": true, "match": "raw"}
+C.sha.e1b_ratchet.py.b49_crossover {"matches_registered": true, "match": "raw"}
+C.sha.e1h_ratchet.py.b42_mentor_decoder {"matches_registered": true, "match": "raw"}
+C.sha.e1h_ratchet.py.b46_life_length {"matches_registered": true, "match": "raw"}
+C.sha.e1h_ratchet.py.b49_crossover {"matches_registered": true, "match": "raw"}
+C.sha.mancheck.py.b42_mentor_decoder {"matches_registered": true, "match": "raw"}
+C.sha.mancheck.py.b46_life_length {"matches_registered": true, "match": "raw"}
+C.sha.mancheck.py.b49_crossover {"matches_registered": true, "match": "raw"}
+C.sha.b42_score.py.b42_mentor_decoder {"matches_registered": true, "match": "raw"}
+C.sha.mancheck_b42.json.b42_mentor_decoder {"matches_registered": true, "match": "raw"}
+C.sha.b42_queue_msi.json.b42_mentor_decoder {"matches_registered": true, "match": "raw"}
+C.sha.b42_mentor_decoder.md.b42_mentor_decoder {"matches_registered": true, "match": "raw"}
+C.sha.e1k_ratchet.py.b46_life_length {"matches_registered": true, "match": "raw"}
+C.sha.e1k_ratchet.py.b49_crossover {"matches_registered": true, "match": "raw"}
+C.sha.b46_score.py.b46_life_length {"matches_registered": true, "match": "raw"}
+C.sha.mancheck_b46.json.b46_life_length {"matches_registered": true, "match": "raw"}
+C.sha.b46_queue_nuc.json.b46_life_length {"matches_registered": true, "match": "raw"}
+C.sha.b46_life_length.md.b46_life_length {"matches_registered": true, "match": "raw"}
+C.sha.b49_score.py.b49_crossover {"matches_registered": true, "match": "raw"}
+C.sha.mancheck_b49.json.b49_crossover {"matches_registered": true, "match": "raw"}
+C.sha.b49_queue_nuc.json.b49_crossover {"matches_registered": true, "match": "raw"}
+C.sha.b49_crossover.md.b49_crossover {"matches_registered": true, "match": "raw"}
+F.mancheck {"passed": true, "lines": ["PASS eI_k4 vs eIc_k4: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_k4 vs eLc_k4: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eB_k4 vs eBc_k4: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_k4 vs eL_k4: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_k4 vs eB_k4: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_k8 vs eIc_k8: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_k8 vs eLc_k8: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eB_k8 vs eBc_k8: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_k8 vs eL_k8: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_k8 vs eB_k8: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_k16 vs eIc_k16: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_k16 vs eLc_k16: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eB_k16 vs eBc_k16: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_k16 vs eL_k16: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_k16 vs eB_k16: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS fL_k8 vs fF_k8: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS fL_k8 vs n0_k8: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eIc_k8 vs n0_k8: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eLc_k8 vs n0_k8: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_k4 vs eI_k8: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_k8 vs eI_k16: 3 paired runs, byte-identical: 0 (allowed 0%) ", "MANIPULATION CHECK PASSED"]}
+F.verdicts.P-0 "HIT"
+F.verdicts.P-1 "HIT"
+F.verdicts.P-2 "HIT"
+F.verdicts.P-3 "HIT"
+F.verdicts.P-4 "miss"
+F.verdicts.P-5 "HIT"
+F.verdicts.P-6 "HIT"
+F.OUTCOME "learned code"
+F.tests.P-0.DL {"mean": 0.6402319004975123, "ci": [0.6269728853233831, 0.6535884417288557], "pos": 30}
+F.tests.P-0.hit true
+F.tests.P-1.R {"mean": 0.04408329601990048, "ci": [0.03991084981343279, 0.04841963961442782], "pos": 30}
+F.tests.P-1.DL {"mean": 0.6006412064676617, "ci": [0.592319950995025, 0.6089852514303481], "pos": 30}
+F.tests.P-1.hit true
+F.tests.P-2.R {"mean": 0.19803715422885576, "ci": [0.18573309844527366, 0.21070942618159205], "pos": 30}
+F.tests.P-2.DL {"mean": 0.613801, "ci": [0.6088281936567164, 0.6187376093283582], "pos": 30}
+F.tests.P-2.hit true
+F.tests.P-3.R {"mean": 0.12590389800995022, "ci": [0.11406112605721395, 0.13801994110696514], "pos": 30}
+F.tests.P-4.R {"mean": 0.007205216417910485, "ci": [-0.0032757965174128917, 0.017927676616915453], "pos": 18}
+F.tests.P-5.eIc_k8 {"mean": 0.5000489452736318, "ci": [0.49935118843283577, 0.5007268985074627], "pos": 30}
+F.tests.P-5.eLc_k8 {"mean": 0.5000741815920399, "ci": [0.49984874036069654, 0.5003006282338309], "pos": 30}
+F.tests.P-5.eBc_k8 {"mean": 0.4999927313432835, "ci": [0.4997667412935324, 0.5002123376243781], "pos": 30}
+F.tests.P-6.R {"mean": 0.047520773631840804, "ci": [0.04026319477611946, 0.054941682400497516], "pos": 30}
+F.reported.CODE eI_k4.R {"mean": 0.154072395522388, "ci": [0.14166189925373135, 0.16676273221393031], "pos": 30}
+F.reported.CODE eI_k4.DL {"mean": 0.5898216915422886, "ci": [0.5838080850124377, 0.5957069768034826], "pos": 30}
+F.reported.CODE eI_k4.hit false
+F.reported.CODE eL_k4.R {"mean": 0.02135922885572139, "ci": [0.01937124154228857, 0.02338984017412937], "pos": 30}
+F.reported.CODE eL_k4.DL {"mean": 0.5785150373134329, "ci": [0.5718995736318407, 0.5852306881840795], "pos": 30}
+F.reported.CODE eL_k4.hit false
+F.reported.CODE eB_k4.R {"mean": 0.148189131840796, "ci": [0.13520708718905466, 0.16151213805970144], "pos": 30}
+F.reported.CODE eB_k4.DL {"mean": 0.5997418358208956, "ci": [0.5947823171641791, 0.6046697074004975], "pos": 30}
+F.reported.CODE eB_k4.hit false
+F.reported.CODE eI_k16.R {"mean": 0.22670684577114428, "ci": [0.21185843650497513, 0.2414051121268657], "pos": 30}
+F.reported.CODE eI_k16.DL {"mean": 0.6315235049751244, "ci": [0.62486360329602, 0.6380752485074626], "pos": 30}
+F.reported.CODE eI_k16.hit true
+F.reported.CODE eL_k16.R {"mean": 0.08649637810945275, "ci": [0.07817085230099503, 0.09507332686567162], "pos": 30}
+F.reported.CODE eL_k16.DL {"mean": 0.6219675547263681, "ci": [0.6117347950870647, 0.6320989501865671], "pos": 30}
+F.reported.CODE eL_k16.hit true
+F.reported.CODE eB_k16.R {"mean": 0.19481972885572138, "ci": [0.1760248703358209, 0.21499342935323382], "pos": 30}
+F.reported.CODE eB_k16.DL {"mean": 0.6243964825870647, "ci": [0.6149049458333333, 0.6340914085820896], "pos": 30}
+F.reported.CODE eB_k16.hit true
+F.reported.eI_k8-n0 {"mean": 0.1445983134328358, "ci": [0.13174776815920394, 0.15790800373134317], "pos": 30}
+F.reported.eL_k8-n0 {"mean": 0.018694415422885503, "ci": [0.01666357350746262, 0.020838328296019802], "pos": 30}
+F.reported.eB_k8-n0 {"mean": 0.15180352985074622, "ci": [0.13749496225124372, 0.16693453389303486], "pos": 30}
+F.reported.eIc_k8-n0 {"mean": -0.05343884079601998, "ci": [-0.0565188856343284, -0.05032117717661697], "pos": 0}
+F.reported.eLc_k8-n0 {"mean": -0.025388880597014978, "ci": [-0.028158176243781162, -0.022764038184079648], "pos": 0}
+F.reported.eBc_k8-n0 {"mean": -0.03974062686567166, "ci": [-0.04443221100746272, -0.03525598109452742], "pos": 0}
+F.reported.fL_k8-n0 {"mean": 0.014408554726368086, "ci": [0.012962765858208852, 0.015918116231343198], "pos": 30}
+F.reported.fF_k8-n0 {"mean": 0.19211908706467656, "ci": [0.1834154856343283, 0.20127791274875614], "pos": 30}
+F.reported.eI_k4-n0 {"mean": 0.11398622636815918, "ci": [0.10182464235074626, 0.1264003126243781], "pos": 30}
+F.reported.eL_k4-n0 {"mean": 0.010726514925373094, "ci": [0.009583027363184048, 0.011905216417910399], "pos": 30}
+F.reported.eB_k4-n0 {"mean": 0.12019599999999997, "ci": [0.1074171990049751, 0.1330711942786069], "pos": 30}
+F.reported.eIc_k4-n0 {"mean": -0.04008616915422887, "ci": [-0.04325396685323386, -0.03714421809701493], "pos": 0}
+F.reported.eLc_k4-n0 {"mean": -0.010632713930348297, "ci": [-0.01172949203980103, -0.00959001013681599], "pos": 0}
+F.reported.eBc_k4-n0 {"mean": -0.02799313184079605, "ci": [-0.030883241169154262, -0.025205616728855778], "pos": 0}
+F.reported.eI_k16-n0 {"mean": 0.15374454975124371, "ci": [0.13995073762437807, 0.16757754832089547], "pos": 30}
+F.reported.eL_k16-n0 {"mean": 0.028405370646766126, "ci": [0.025162394278606923, 0.03170156386815919], "pos": 30}
+F.reported.eB_k16-n0 {"mean": 0.12758873880597008, "ci": [0.11190700727611935, 0.144213837624378], "pos": 30}
+F.reported.eIc_k16-n0 {"mean": -0.07296229601990056, "ci": [-0.07726733843283587, -0.06893468924129362], "pos": 0}
+F.reported.eLc_k16-n0 {"mean": -0.05809100746268661, "ci": [-0.06420311983830855, -0.0522431004975125], "pos": 0}
+F.reported.eBc_k16-n0 {"mean": -0.06723099004975129, "ci": [-0.07458619521144289, -0.0602755713308458], "pos": 0}
+F.reported.mentor.eI_k8.MACC 0.7545646368159203
+F.reported.mentor.eI_k8.MBEST 0.5727521766169155
+F.reported.mentor.eL_k8.MACC 0.7453265497512438
+F.reported.mentor.eL_k8.MBEST 0.5445249378109452
+F.reported.mentor.eB_k8.MACC 0.7513280771144276
+F.reported.mentor.eB_k8.MBEST 0.5689126243781094
+F.reported.mentor.eIc_k8.MACC 0.7489942064676617
+F.reported.mentor.eIc_k8.MBEST 0.5385721393034826
+F.reported.mentor.eLc_k8.MACC 0.7467229527363184
+F.reported.mentor.eLc_k8.MBEST 0.5382305970149253
+F.reported.mentor.eBc_k8.MACC 0.7477194527363182
+F.reported.mentor.eBc_k8.MBEST 0.5380227611940298
+F.reported.mentor.fL_k8.MACC 0.7439339502487562
+F.reported.mentor.fL_k8.MBEST 0.541178233830846
+F.reported.mentor.fF_k8.MACC 0.7395858681592038
+F.reported.mentor.fF_k8.MBEST 0.5539554104477612
+F.reported.mentor.eI_k4.MACC 0.7514632960199006
+F.reported.mentor.eI_k4.MBEST 0.5636756218905473
+F.reported.mentor.eL_k4.MACC 0.7447409527363182
+F.reported.mentor.eL_k4.MBEST 0.5416588308457712
+F.reported.mentor.eB_k4.MACC 0.7499219154228854
+F.reported.mentor.eB_k4.MBEST 0.5619271144278606
+F.reported.mentor.eIc_k4.MACC 0.7478227835820894
+F.reported.mentor.eIc_k4.MBEST 0.5384062189054727
+F.reported.mentor.eLc_k4.MACC 0.7455885597014926
+F.reported.mentor.eLc_k4.MBEST 0.5385207089552237
+F.reported.mentor.eBc_k4.MACC 0.7468418532338309
+F.reported.mentor.eBc_k4.MBEST 0.5385429726368159
+F.reported.mentor.eI_k16.MACC 0.7574018159203979
+F.reported.mentor.eI_k16.MBEST 0.5781504353233832
+F.reported.mentor.eL_k16.MACC 0.7465253084577115
+F.reported.mentor.eL_k16.MBEST 0.5488429104477613
+F.reported.mentor.eB_k16.MACC 0.7548612761194029
+F.reported.mentor.eB_k16.MBEST 0.570735696517413
+F.reported.mentor.eIc_k16.MACC 0.7498645597014926
+F.reported.mentor.eIc_k16.MBEST 0.5376092661691542
+F.reported.mentor.eLc_k16.MACC 0.7491377935323383
+F.reported.mentor.eLc_k16.MBEST 0.5370415422885573
+F.reported.mentor.eBc_k16.MACC 0.7496921890547263
+F.reported.mentor.eBc_k16.MBEST 0.5365606343283582
+F.cells.eI_k8.R 0.9834461592039799
+F.cells.eI_k8.DL 0.613801
+F.cells.eI_k8.DA 0.6137774577114428
+F.cells.eI_k8.MACC 0.7545646368159203
+F.cells.eI_k8.MBEST 0.5727521766169155
+F.cells.eL_k8.R 0.85754226119403
+F.cells.eL_k8.DL 0.6006412064676617
+F.cells.eL_k8.DA 0.5638766592039802
+F.cells.eL_k8.MACC 0.7453265497512438
+F.cells.eL_k8.MBEST 0.5445249378109452
+F.cells.eB_k8.R 0.9906513756218905
+F.cells.eB_k8.DL 0.622674644278607
+F.cells.eB_k8.DA 0.6134021417910447
+F.cells.eB_k8.MACC 0.7513280771144276
+F.cells.eB_k8.MBEST 0.5689126243781094
+F.cells.eIc_k8.R 0.7854090049751243
+F.cells.eIc_k8.DL 0.5000489452736318
+F.cells.eIc_k8.DA 0.5001254129353234
+F.cells.eIc_k8.MACC 0.7489942064676617
+F.cells.eIc_k8.MBEST 0.5385721393034826
+F.cells.eLc_k8.R 0.8134589651741293
+F.cells.eLc_k8.DL 0.5000741815920399
+F.cells.eLc_k8.DA 0.5000795024875623
+F.cells.eLc_k8.MACC 0.7467229527363184
+F.cells.eLc_k8.MBEST 0.5382305970149253
+F.cells.eBc_k8.R 0.7991072189054725
+F.cells.eBc_k8.DL 0.4999927313432835
+F.cells.eBc_k8.DA 0.4999636442786069
+F.cells.eBc_k8.MACC 0.7477194527363182
+F.cells.eBc_k8.MBEST 0.5380227611940298
+F.cells.fL_k8.R 0.8532564004975125
+F.cells.fL_k8.DL 0.6402319004975123
+F.cells.fL_k8.DA 0.586608447761194
+F.cells.fL_k8.MACC 0.7439339502487562
+F.cells.fL_k8.MBEST 0.541178233830846
+F.cells.fF_k8.R 1.0309669328358209
+F.cells.fF_k8.DL 0.7394353606965173
+F.cells.fF_k8.DA 0.7395858681592038
+F.cells.fF_k8.MACC 0.7395858681592038
+F.cells.fF_k8.MBEST 0.5539554104477612
+F.cells.n0_k8.R 0.8388478457711444
+F.cells.n0_k8.DL 0.5
+F.cells.n0_k8.DA 0.5
+F.cells.n0_k8.MACC NaN
+F.cells.n0_k8.MBEST NaN
+F.cells.eI_k4.R 0.9528340721393035
+F.cells.eI_k4.DL 0.5898216915422886
+F.cells.eI_k4.DA 0.589908815920398
+F.cells.eI_k4.MACC 0.7514632960199006
+F.cells.eI_k4.MBEST 0.5636756218905473
+F.cells.eL_k4.R 0.8495743606965174
+F.cells.eL_k4.DL 0.5785150373134329
+F.cells.eL_k4.DA 0.5497947786069652
+F.cells.eL_k4.MACC 0.7447409527363182
+F.cells.eL_k4.MBEST 0.5416588308457712
+F.cells.eB_k4.R 0.959043845771144
+F.cells.eB_k4.DL 0.5997418358208956
+F.cells.eB_k4.DA 0.5919769900497512
+F.cells.eB_k4.MACC 0.7499219154228854
+F.cells.eB_k4.MBEST 0.5619271144278606
+F.cells.eIc_k4.R 0.7987616766169154
+F.cells.eIc_k4.DL 0.4998791517412935
+F.cells.eIc_k4.DA 0.49986435074626867
+F.cells.eIc_k4.MACC 0.7478227835820894
+F.cells.eIc_k4.MBEST 0.5384062189054727
+F.cells.eLc_k4.R 0.828215131840796
+F.cells.eLc_k4.DL 0.5000012935323384
+F.cells.eLc_k4.DA 0.5000679278606965
+F.cells.eLc_k4.MACC 0.7455885597014926
+F.cells.eLc_k4.MBEST 0.5385207089552237
+F.cells.eBc_k4.R 0.8108547139303481
+F.cells.eBc_k4.DL 0.4999935298507462
+F.cells.eBc_k4.DA 0.4998556592039802
+F.cells.eBc_k4.MACC 0.7468418532338309
+F.cells.eBc_k4.MBEST 0.5385429726368159
+F.cells.eI_k16.R 0.9925923955223879
+F.cells.eI_k16.DL 0.6315235049751244
+F.cells.eI_k16.DA 0.6314916890547264
+F.cells.eI_k16.MACC 0.7574018159203979
+F.cells.eI_k16.MBEST 0.5781504353233832
+F.cells.eL_k16.R 0.8672532164179104
+F.cells.eL_k16.DL 0.6219675547263681
+F.cells.eL_k16.DA 0.5776974676616917
+F.cells.eL_k16.MACC 0.7465253084577115
+F.cells.eL_k16.MBEST 0.5488429104477613
+F.cells.eB_k16.R 0.9664365845771143
+F.cells.eB_k16.DL 0.6243964825870647
+F.cells.eB_k16.DA 0.6147905323383084
+F.cells.eB_k16.MACC 0.7548612761194029
+F.cells.eB_k16.MBEST 0.570735696517413
+F.cells.eIc_k16.R 0.7658855497512439
+F.cells.eIc_k16.DL 0.500220380597015
+F.cells.eIc_k16.DA 0.5001489154228856
+F.cells.eIc_k16.MACC 0.7498645597014926
+F.cells.eIc_k16.MBEST 0.5376092661691542
+F.cells.eLc_k16.R 0.7807568383084578
+F.cells.eLc_k16.DL 0.5002116218905471
+F.cells.eLc_k16.DA 0.5001030696517413
+F.cells.eLc_k16.MACC 0.7491377935323383
+F.cells.eLc_k16.MBEST 0.5370415422885573
+F.cells.eBc_k16.R 0.7716168557213928
+F.cells.eBc_k16.DL 0.5001625174129354
+F.cells.eBc_k16.DA 0.500050315920398
+F.cells.eBc_k16.MACC 0.7496921890547263
+F.cells.eBc_k16.MBEST 0.5365606343283582
+G.mancheck {"passed": true, "lines": ["PASS eI_L40 vs eIc_L40: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_L40 vs eLc_L40: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_L40 vs eL_L40: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS fL_L40 vs n0_L40: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_L80 vs eIc_L80: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_L80 vs eLc_L80: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_L80 vs eL_L80: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS fL_L80 vs n0_L80: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_L160 vs eIc_L160: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_L160 vs eLc_L160: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_L160 vs eL_L160: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS fL_L160 vs n0_L160: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_L40 vs eL_L80: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_L80 vs eL_L160: 3 paired runs, byte-identical: 0 (allowed 0%) ", "MANIPULATION CHECK PASSED"]}
+G.verdicts.P-1 "HIT"
+G.verdicts.P-2 "HIT"
+G.verdicts.P-3 "HIT"
+G.verdicts.P-4 "HIT"
+G.verdicts.P-5 "HIT"
+G.verdicts.P-6 "HIT"
+G.tests.P-1.R {"mean": 0.04883014427860696, "ci": [0.04465883656716418, 0.05304534944029849], "pos": 30}
+G.tests.P-1.DL {"mean": 0.6093539676616914, "ci": [0.6004332540422885, 0.6181861231343283], "pos": 30}
+G.tests.P-1.hit true
+G.tests.P-2.R {"mean": 0.21139390547263678, "ci": [0.19712610541044776, 0.2266634408582089], "pos": 30}
+G.tests.P-2.DL {"mean": 0.6167499552238805, "ci": [0.6118080277363186, 0.621442586504975], "pos": 30}
+G.tests.P-2.hit true
+G.tests.P-3 {"mean": 0.01690419154228849, "ci": [0.012832537002487435, 0.02088745528606956], "pos": 28}
+G.tests.P-4 {"mean": -0.12046629104477603, "ci": [-0.13342199776119387, -0.10785828047263676], "pos": 0}
+G.tests.P-5.R {"mean": 0.06573433582089545, "ci": [0.06333664328358198, 0.0680512588930348], "pos": 30}
+G.tests.P-5.DL {"mean": 0.7031893208955224, "ci": [0.6953181940920398, 0.7108814961442785], "pos": 30}
+G.tests.P-5.hit true
+G.tests.P-6.40.DL {"mean": 0.6537304079601988, "ci": [0.6389301604477611, 0.6688500123756219], "pos": 30}
+G.tests.P-6.40.hit true
+G.tests.P-6.80.DL {"mean": 0.7477530497512438, "ci": [0.7318553297885574, 0.7632344257462687], "pos": 30}
+G.tests.P-6.80.hit true
+G.tests.P-6.160.DL {"mean": 0.8023578582089552, "ci": [0.7890794914179106, 0.8150021941542289], "pos": 30}
+G.tests.P-6.160.hit true
+G.reported.CODE eL L80.R {"mean": 0.06485121641791046, "ci": [0.061397570584577094, 0.06828088706467668], "pos": 30}
+G.reported.CODE eL L80.DL {"mean": 0.665651791044776, "ci": [0.6566700032960199, 0.6743862089552238], "pos": 30}
+G.reported.CODE eL L80.hit true
+G.reported.CODE eI L80.R {"mean": 0.1370523532338308, "ci": [0.12802015478855716, 0.14656185236318395], "pos": 30}
+G.reported.CODE eI L80.DL {"mean": 0.632558671641791, "ci": [0.6269759089552239, 0.6383698116915423], "pos": 30}
+G.reported.CODE eI L80.hit true
+G.reported.CODE eI L160.R {"mean": 0.07095952985074629, "ci": [0.06303156896766178, 0.07913609987562187], "pos": 30}
+G.reported.CODE eI L160.DL {"mean": 0.6453188233830844, "ci": [0.6400800189676618, 0.6507249697139305], "pos": 30}
+G.reported.CODE eI L160.hit true
+G.reported.eI-n0 L40 {"mean": 0.15258545771144277, "ci": [0.13782454440298506, 0.16843012860696513], "pos": 30}
+G.reported.eIc-n0 L40 {"mean": -0.05880844776119403, "ci": [-0.06355000945273637, -0.0546314930348259], "pos": 0}
+G.reported.eL-n0 L40 {"mean": 0.019886271144278635, "ci": [0.01786025254975126, 0.021924574440298553], "pos": 30}
+G.reported.eLc-n0 L40 {"mean": -0.028943873134328335, "ci": [-0.031884709701492486, -0.026231182338308432], "pos": 0}
+G.reported.fL-n0 L40 {"mean": 0.014622097014925416, "ci": [0.013153656343283582, 0.016024023631840804], "pos": 30}
+G.reported.eI-n0 L80 {"mean": 0.09494134079601989, "ci": [0.08524499881840797, 0.10541397064676616], "pos": 30}
+G.reported.eIc-n0 L80 {"mean": -0.042111012437810916, "ci": [-0.04410558034825861, -0.04009256753731339], "pos": 0}
+G.reported.eL-n0 L80 {"mean": 0.031095400497512436, "ci": [0.028863522450248785, 0.03348388034825867], "pos": 30}
+G.reported.eLc-n0 L80 {"mean": -0.03375581592039803, "ci": [-0.03675563662935324, -0.030919845646766222], "pos": 0}
+G.reported.fL-n0 L80 {"mean": 0.018753121890547328, "ci": [0.016675599253731372, 0.020761740858209032], "pos": 30}
+G.reported.eI-n0 L160 {"mean": 0.04038413432835822, "ci": [0.032321188805970215, 0.048837308644278654], "pos": 30}
+G.reported.eIc-n0 L160 {"mean": -0.030575395522388076, "ci": [-0.031729249253731336, -0.02945994036069647], "pos": 0}
+G.reported.eL-n0 L160 {"mean": 0.028151238805970123, "ci": [0.02489789713930342, 0.031168199067164143], "pos": 30}
+G.reported.eLc-n0 L160 {"mean": -0.037583097014925335, "ci": [-0.04051841442786074, -0.03484210920397993], "pos": 0}
+G.reported.fL-n0 L160 {"mean": 0.012817007462686584, "ci": [0.010210013246268619, 0.015279157089552284], "pos": 29}
+G.cells.eI_L40.R 1.047152644278607
+G.cells.eI_L40.DL 0.6167499552238805
+G.cells.eI_L80.R 1.1665388432835824
+G.cells.eI_L80.DL 0.632558671641791
+G.cells.eI_L160.R 1.250463358208955
+G.cells.eI_L160.DL 0.6453188233830844
+G.cells.eIc_L40.R 0.8357587388059702
+G.cells.eIc_L40.DL 0.4993645597014925
+G.cells.eIc_L80.R 1.0294864900497513
+G.cells.eIc_L80.DL 0.4995509577114428
+G.cells.eIc_L160.R 1.1795038283582089
+G.cells.eIc_L160.DL 0.4997205995024876
+G.cells.eL_L40.R 0.9144534577114426
+G.cells.eL_L40.DL 0.6093539676616914
+G.cells.eL_L80.R 1.1026929029850747
+G.cells.eL_L80.DL 0.665651791044776
+G.cells.eL_L160.R 1.2382304626865672
+G.cells.eL_L160.DL 0.7031893208955224
+G.cells.eLc_L40.R 0.8656233134328358
+G.cells.eLc_L40.DL 0.5001751865671642
+G.cells.eLc_L80.R 1.0378416865671642
+G.cells.eLc_L80.DL 0.5002494726368157
+G.cells.eLc_L160.R 1.1724961268656717
+G.cells.eLc_L160.DL 0.5001666069651741
+G.cells.fL_L40.R 0.9091892835820894
+G.cells.fL_L40.DL 0.6537304079601988
+G.cells.fL_L80.R 1.0903506243781098
+G.cells.fL_L80.DL 0.7477530497512438
+G.cells.fL_L160.R 1.2228962313432836
+G.cells.fL_L160.DL 0.8023578582089552
+G.cells.n0_L40.R 0.894567186567164
+G.cells.n0_L40.DL 0.5
+G.cells.n0_L80.R 1.0715975024875621
+G.cells.n0_L80.DL 0.5
+G.cells.n0_L160.R 1.2100792238805973
+G.cells.n0_L160.DL 0.5
+H.mancheck {"passed": true, "lines": ["PASS eI_L240 vs eIc_L240: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_L240 vs eLc_L240: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_L240 vs eL_L240: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS fL_L240 vs n0_L240: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_L320 vs eIc_L320: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_L320 vs eLc_L320: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eI_L320 vs eL_L320: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS fL_L320 vs n0_L320: 3 paired runs, byte-identical: 0 (allowed 0%) ", "PASS eL_L240 vs eL_L320: 3 paired runs, byte-identical: 0 (allowed 0%) ", "MANIPULATION CHECK PASSED"]}
+H.verdicts.P-1 "HIT"
+H.verdicts.P-2 "HIT"
+H.verdicts.P-3 "HIT"
+H.verdicts.P-4 "HIT"
+H.verdicts.P-6 "HIT"
+H.OUTCOME "learned overtakes"
+H.tests.P-1 {"mean": 0.013823920398009896, "ci": [0.010319386318407947, 0.01730056927860692], "pos": 26}
+H.tests.P-2 {"mean": 0.0057445995024875095, "ci": [0.0003706050373134192, 0.011050108271144157], "pos": 20}
+H.tests.P-3 {"mean": -0.008079320895522386, "ci": [-0.013880652922885562, -0.0022914526119403008], "pos": 10}
+H.tests.P-4 {"mean": 0.06947664427860696, "ci": [0.06371789651741293, 0.07542100796019903], "pos": 30}
+H.tests.P-6.240.DL {"mean": 0.8110446393034826, "ci": [0.8011501240049751, 0.8208089691542287], "pos": 30}
+H.tests.P-6.240.hit true
+H.tests.P-6.320.DL {"mean": 0.8228659303482588, "ci": [0.8138015558457712, 0.8318728363805968], "pos": 30}
+H.tests.P-6.320.hit true
+H.reported.split L240.R_eL_minus_eI {"mean": 0.0057445995024875095, "ci": [0.0003706050373134192, 0.011050108271144157], "pos": 20}
+H.reported.split L240.DL_eL_minus_eI {"mean": 0.06441183582089552, "ci": [0.05781398874378108, 0.07139579546019897], "pos": 30}
+H.reported.split L320.R_eL_minus_eI {"mean": 0.013823920398009896, "ci": [0.010319386318407947, 0.01730056927860692], "pos": 26}
+H.reported.split L320.DL_eL_minus_eI {"mean": 0.06947664427860696, "ci": [0.06371789651741293, 0.07542100796019903], "pos": 30}
+H.reported.CODE eL L240.R {"mean": 0.06083195522388059, "ci": [0.05927111716417914, 0.062364719340795995], "pos": 30}
+H.reported.CODE eL L240.DL {"mean": 0.7115520820895523, "ci": [0.7054556460199005, 0.717576803544776], "pos": 30}
+H.reported.CODE eL L240.hit true
+H.reported.CODE eI L240.R {"mean": 0.0462527810945274, "ci": [0.03868668936567172, 0.05403031150497515], "pos": 29}
+H.reported.CODE eI L240.DL {"mean": 0.6471402462686567, "ci": [0.6420479506218906, 0.6521528682835821], "pos": 30}
+H.reported.CODE eI L240.hit true
+H.reported.eI-n0 L240 {"mean": 0.019022253731343346, "ci": [0.011230321828358272, 0.026823144278607016], "pos": 25}
+H.reported.eIc-n0 L240 {"mean": -0.027230527363184053, "ci": [-0.028715252674129377, -0.025841684763681566], "pos": 0}
+H.reported.eL-n0 L240 {"mean": 0.024766853233830856, "ci": [0.021231089303482595, 0.028140247761194056], "pos": 30}
+H.reported.eLc-n0 L240 {"mean": -0.03606510199004973, "ci": [-0.039224643905472645, -0.03311394452736314], "pos": 0}
+H.reported.fL-n0 L240 {"mean": 0.010583460199005001, "ci": [0.007839804975124438, 0.013230690360696575], "pos": 26}
+H.reported.CODE eL L320.R {"mean": 0.05696984079601987, "ci": [0.05532525, 0.058644837686567114], "pos": 30}
+H.reported.CODE eL L320.DL {"mean": 0.7207802462686567, "ci": [0.7152236980099503, 0.7263176463930349], "pos": 30}
+H.reported.CODE eL L320.hit true
+H.reported.CODE eI L320.R {"mean": 0.029005569651741298, "ci": [0.023498541169154195, 0.03462258768656718], "pos": 30}
+H.reported.CODE eI L320.DL {"mean": 0.6513036019900499, "ci": [0.6468664874378109, 0.6556040449626865], "pos": 30}
+H.reported.CODE eI L320.hit true
+H.reported.eI-n0 L320 {"mean": 0.005641564676616894, "ci": [-0.00017835161691547594, 0.011607059390547231], "pos": 16}
+H.reported.eIc-n0 L320 {"mean": -0.023364004975124406, "ci": [-0.02411311411691546, -0.022633459266169182], "pos": 0}
+H.reported.eL-n0 L320 {"mean": 0.019465485074626792, "ci": [0.01559730677860692, 0.023263815236318326], "pos": 27}
+H.reported.eLc-n0 L320 {"mean": -0.03750435572139309, "ci": [-0.040696810634328486, -0.03454231057213935], "pos": 0}
+H.reported.fL-n0 L320 {"mean": 0.006675992537313421, "ci": [0.003935273631840754, 0.009344342350746293], "pos": 24}
+H.cells.eI_L240.R 1.1025757437810948
+H.cells.eI_L240.DL 0.6471402462686567
+H.cells.eI_L320.R 1.1273844676616915
+H.cells.eI_L320.DL 0.6513036019900499
+H.cells.eIc_L240.R 1.0563229626865671
+H.cells.eIc_L240.DL 0.499309196517413
+H.cells.eIc_L320.R 1.0983788980099503
+H.cells.eIc_L320.DL 0.49949671890547265
+H.cells.eL_L240.R 1.1083203432835824
+H.cells.eL_L240.DL 0.7115520820895523
+H.cells.eL_L320.R 1.1412083880597015
+H.cells.eL_L320.DL 0.7207802462686567
+H.cells.eLc_L240.R 1.0474883880597015
+H.cells.eLc_L240.DL 0.500236263681592
+H.cells.eLc_L320.R 1.0842385472636813
+H.cells.eLc_L320.DL 0.5002168258706468
+H.cells.fL_L240.R 1.0941369502487561
+H.cells.fL_L240.DL 0.8110446393034826
+H.cells.fL_L320.R 1.1284188955223882
+H.cells.fL_L320.DL 0.8228659303482588
+H.cells.n0_L240.R 1.0835534900497514
+H.cells.n0_L240.DL 0.5
+H.cells.n0_L320.R 1.1217429029850743
+H.cells.n0_L320.DL 0.5
+X.b42.P1_margin {"mean": 0.0006412064676617035, "ci": [-0.00768004900497509, 0.00898525143034825], "pos": 17, "n_at_or_above": 17}
+X.b42.dnorm.eI 0.282202815920398
+X.b42.dnorm.eL 0.07114965671641792
+X.b42.dnorm.eIc 0.2706065223880597
+X.b42.dnorm.eLc 0.02677160945273632
+X.b46.decomp.eI_L40_to_L160 {"mean": -0.11220132338308456, "ci": [-0.12677625074626864, -0.0982943572139303], "pos": 0}
+X.b46.decomp.eL_L40_to_L160 {"mean": 0.00826496766169149, "ci": [0.004198465485074494, 0.012155255845771078], "pos": 21}
+X.b46.decomp.eLc_L40_to_L160 {"mean": -0.008639223880596998, "ci": [-0.009636777176616923, -0.007688127549751199], "pos": 0}
+X.b46.decomp.eI_L80_to_L160 {"mean": -0.05455720646766164, "ci": [-0.06377428980099495, -0.045363757711442784], "pos": 0}
+X.b46.decomp.eL_L80_to_L160 {"mean": -0.0029441616915423167, "ci": [-0.00544070018656717, -0.0005440442164179058], "pos": 10}
+X.b46.R_eI_minus_eL.40 {"mean": 0.13269918656716415, "ci": [0.117947960261194, 0.148023747823383], "pos": 30}
+X.b46.R_eI_minus_eL.80 {"mean": 0.06384594029850743, "ci": [0.055098377363184056, 0.0729927612562189], "pos": 30}
+X.b46.R_eI_minus_eL.160 {"mean": 0.012232895522388102, "ci": [0.006114886007462771, 0.018947842723880566], "pos": 19}
+X.b46.DL_eL_minus_eI.40 {"mean": -0.007395987562189077, "ci": [-0.014500822139303489, 3.898955223878143e-05], "pos": 8}
+X.b46.DL_eL_minus_eI.80 {"mean": 0.033093119402985066, "ci": [0.026372736131840765, 0.04003233264925373], "pos": 29}
+X.b46.DL_eL_minus_eI.160 {"mean": 0.05787049751243783, "ci": [0.0513098144278607, 0.06446026075870648], "pos": 30}
+X.b46.DA_eL_minus_eI.40 {"mean": -0.046759393034825854, "ci": [-0.051906070149253705, -0.041340531840796], "pos": 0}
+X.b46.DA_eL_minus_eI.80 {"mean": -0.014165298507462731, "ci": [-0.020006029539801014, -0.008130218967661763], "pos": 7}
+X.b46.DA_eL_minus_eI.160 {"mean": 0.019468527363184086, "ci": [0.012960316480099519, 0.026146160945273632], "pos": 27}
+X.b46.mentor.40.MACC 0.756250303482587
+X.b46.mentor.40.MBEST 0.5736381218905472
+X.b46.mentor.80.MACC 0.7899099029850748
+X.b46.mentor.80.MBEST 0.6577267736318408
+X.b46.mentor.160.MACC 0.8172367064676619
+X.b46.mentor.160.MBEST 0.7253274253731343
+X.b46.dnorm.eI.40 0.27954871393034836
+X.b46.dnorm.eI.80 0.2704065323383084
+X.b46.dnorm.eI.160 0.2588887512437811
+X.b46.dnorm.eL.40 0.07650277363184081
+X.b46.dnorm.eL.80 0.130749552238806
+X.b46.dnorm.eL.160 0.18660524129353237
+Y.blocks.L240.100_199.eL_minus_eI {"mean": 0.012087213333333246, "ci": [0.008204667749999893, 0.015895426916666497], "pos": 26}
+Y.blocks.L240.100_199.eI_minus_n0 {"mean": 0.012219040000000018, "ci": [0.0061972185000000474, 0.018138786666666698], "pos": 23}
+Y.blocks.L240.200_265.eL_minus_eI {"mean": 0.010680934343434308, "ci": [0.005768799116161601, 0.015535734343434296], "pos": 24}
+Y.blocks.L240.200_265.eI_minus_n0 {"mean": 0.013868934343434326, "ci": [0.006478351767676749, 0.021332722474747417], "pos": 22}
+Y.blocks.L240.266_332.eL_minus_eI {"mean": 0.0072650447761194005, "ci": [0.001810358955223844, 0.012804845895522287], "pos": 19}
+Y.blocks.L240.266_332.eI_minus_n0 {"mean": 0.017365074626865703, "ci": [0.009251532338308478, 0.025368601616915454], "pos": 23}
+Y.blocks.L240.333_399.eL_minus_eI {"mean": 0.004224154228855744, "ci": [-0.001240101119402907, 0.00957814888059715], "pos": 18}
+Y.blocks.L240.333_399.eI_minus_n0 {"mean": 0.020679432835820917, "ci": [0.013052791293532371, 0.028434973383084594], "pos": 25}
+Y.blocks.L320.100_199.eL_minus_eI {"mean": 0.014395003333333297, "ci": [0.010614840083333256, 0.018233893583333296], "pos": 27}
+Y.blocks.L320.200_265.eL_minus_eI {"mean": 0.01181998484848481, "ci": [0.007219260858585823, 0.01638623093434339], "pos": 24}
+Y.blocks.L320.266_332.eL_minus_eI {"mean": 0.013626089552238844, "ci": [0.009859650124378129, 0.017397500746268647], "pos": 27}
+Y.blocks.L320.333_399.eL_minus_eI {"mean": 0.014021751243781093, "ci": [0.010267400995024866, 0.01770416256218908], "pos": 27}
+Y.window.L240.200 {"mean": 0.007373589999999963, "ci": [0.0022541407916666398, 0.012399767124999923], "pos": 22}
+Y.window.L240.250 {"mean": 0.006142202222222215, "ci": [0.0008004227222222291, 0.011413349166666666], "pos": 20}
+Y.window.L240.266 {"mean": 0.0057445995024875095, "ci": [0.0003706050373134192, 0.011050108271144157], "pos": 20}
+Y.window.L240.300 {"mean": 0.004738316666666668, "ci": [-0.0007044143333333356, 0.010092554916666729], "pos": 18}
+Y.window.L240.350 {"mean": 0.003936973333333327, "ci": [-0.0015589986666666902, 0.009425721999999958], "pos": 19}
+Y.delta_L240_to_L320.eI {"mean": -0.01338068905472645, "ci": [-0.018967946455223983, -0.007695029601990173], "pos": 7}
+Y.delta_L240_to_L320.eL {"mean": -0.005301368159204064, "ci": [-0.006492521828358275, -0.004122532649253756], "pos": 2}
+Y.mentor.240.MACC 0.8237998383084577
+Y.mentor.240.MBEST 0.7426059651741294
+Y.mentor.320.MACC 0.8337274228855722
+Y.mentor.320.MBEST 0.7661185995024875
+Y.slope_eI_n0.L240.slope 0.005211589670694147
+Y.slope_eI_n0.L240.ci [0.0018298075952734242, 0.008421627726031498]
+C.jobs {"b42": 63, "b46": 54, "b49": 36}

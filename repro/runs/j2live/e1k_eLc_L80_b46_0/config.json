@@ -1,0 +1,33 @@
+{
+ "exp": "E1k",
+ "arm": "eLc",
+ "tags": [
+  "_b46s00",
+  "_b46s01",
+  "_b46s02",
+  "_b46s03",
+  "_b46s04",
+  "_b46s05",
+  "_b46s06",
+  "_b46s07",
+  "_b46s08",
+  "_b46s09"
+ ],
+ "gens": 400,
+ "code_crc32": 2282471716,
+ "consts": {
+  "SENDER": "evo",
+  "DEC": "L",
+  "KEY": 1,
+  "K": 8,
+  "S": 8,
+  "ETA": 0.02,
+  "DELTA_F": 0.5,
+  "TARGET": "own",
+  "LIFE": 80,
+  "SD_E": 0.05,
+  "SD_D": 0.02,
+  "CHANNEL": "per-trial mentor"
+ },
+ "minutes": 3.948
+}

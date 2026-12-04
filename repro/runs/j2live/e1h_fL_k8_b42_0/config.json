@@ -1,0 +1,32 @@
+{
+ "exp": "E1h",
+ "arm": "fL",
+ "tags": [
+  "_b42s00",
+  "_b42s01",
+  "_b42s02",
+  "_b42s03",
+  "_b42s04",
+  "_b42s05",
+  "_b42s06",
+  "_b42s07",
+  "_b42s08",
+  "_b42s09"
+ ],
+ "gens": 400,
+ "code_crc32": 1264378944,
+ "consts": {
+  "SENDER": "fixed",
+  "DEC": "L",
+  "KEY": 0,
+  "K": 8,
+  "S": 8,
+  "ETA": 0.02,
+  "DELTA_F": 0.5,
+  "TARGET": "own",
+  "SD_E": 0.05,
+  "SD_D": 0.02,
+  "CHANNEL": "per-trial mentor"
+ },
+ "minutes": 1.912
+}

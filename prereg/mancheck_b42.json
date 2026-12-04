@@ -1,0 +1,1250 @@
+{
+ "runs": {
+  "eI_k8": [
+   "e1h_eI_k8_b42_?"
+  ],
+  "eL_k8": [
+   "e1h_eL_k8_b42_?"
+  ],
+  "eB_k8": [
+   "e1h_eB_k8_b42_?"
+  ],
+  "eIc_k8": [
+   "e1h_eIc_k8_b42_?"
+  ],
+  "eLc_k8": [
+   "e1h_eLc_k8_b42_?"
+  ],
+  "eBc_k8": [
+   "e1h_eBc_k8_b42_?"
+  ],
+  "fL_k8": [
+   "e1h_fL_k8_b42_?"
+  ],
+  "fF_k8": [
+   "e1h_fF_k8_b42_?"
+  ],
+  "n0_k8": [
+   "e1h_n0_k8_b42_?"
+  ],
+  "eI_k4": [
+   "e1h_eI_k4_b42_?"
+  ],
+  "eL_k4": [
+   "e1h_eL_k4_b42_?"
+  ],
+  "eB_k4": [
+   "e1h_eB_k4_b42_?"
+  ],
+  "eIc_k4": [
+   "e1h_eIc_k4_b42_?"
+  ],
+  "eLc_k4": [
+   "e1h_eLc_k4_b42_?"
+  ],
+  "eBc_k4": [
+   "e1h_eBc_k4_b42_?"
+  ],
+  "eI_k16": [
+   "e1h_eI_k16_b42_?"
+  ],
+  "eL_k16": [
+   "e1h_eL_k16_b42_?"
+  ],
+  "eB_k16": [
+   "e1h_eB_k16_b42_?"
+  ],
+  "eIc_k16": [
+   "e1h_eIc_k16_b42_?"
+  ],
+  "eLc_k16": [
+   "e1h_eLc_k16_b42_?"
+  ],
+  "eBc_k16": [
+   "e1h_eBc_k16_b42_?"
+  ]
+ },
+ "arm_tokens": {
+  "eI_k8": [
+   "e1h_eI_k8_b42_"
+  ],
+  "eL_k8": [
+   "e1h_eL_k8_b42_"
+  ],
+  "eB_k8": [
+   "e1h_eB_k8_b42_"
+  ],
+  "eIc_k8": [
+   "e1h_eIc_k8_b42_"
+  ],
+  "eLc_k8": [
+   "e1h_eLc_k8_b42_"
+  ],
+  "eBc_k8": [
+   "e1h_eBc_k8_b42_"
+  ],
+  "fL_k8": [
+   "e1h_fL_k8_b42_"
+  ],
+  "fF_k8": [
+   "e1h_fF_k8_b42_"
+  ],
+  "n0_k8": [
+   "e1h_n0_k8_b42_"
+  ],
+  "eI_k4": [
+   "e1h_eI_k4_b42_"
+  ],
+  "eL_k4": [
+   "e1h_eL_k4_b42_"
+  ],
+  "eB_k4": [
+   "e1h_eB_k4_b42_"
+  ],
+  "eIc_k4": [
+   "e1h_eIc_k4_b42_"
+  ],
+  "eLc_k4": [
+   "e1h_eLc_k4_b42_"
+  ],
+  "eBc_k4": [
+   "e1h_eBc_k4_b42_"
+  ],
+  "eI_k16": [
+   "e1h_eI_k16_b42_"
+  ],
+  "eL_k16": [
+   "e1h_eL_k16_b42_"
+  ],
+  "eB_k16": [
+   "e1h_eB_k16_b42_"
+  ],
+  "eIc_k16": [
+   "e1h_eIc_k16_b42_"
+  ],
+  "eLc_k16": [
+   "e1h_eLc_k16_b42_"
+  ],
+  "eBc_k16": [
+   "e1h_eBc_k16_b42_"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "eI_k8"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eI_k8"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eI_k8"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eI_k8"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eI_k8"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eI_k8"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eI_k8"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eL_k8"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eL_k8"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "eL_k8"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eL_k8"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eL_k8"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eL_k8"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eL_k8"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eB_k8"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eB_k8"
+   ],
+   "key": "DEC",
+   "value": "B"
+  },
+  {
+   "arms": [
+    "eB_k8"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eB_k8"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eB_k8"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eB_k8"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eB_k8"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eIc_k8"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eIc_k8"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eIc_k8"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eIc_k8"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eIc_k8"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eIc_k8"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eIc_k8"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eLc_k8"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eLc_k8"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "eLc_k8"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eLc_k8"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eLc_k8"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eLc_k8"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eLc_k8"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eBc_k8"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eBc_k8"
+   ],
+   "key": "DEC",
+   "value": "B"
+  },
+  {
+   "arms": [
+    "eBc_k8"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eBc_k8"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eBc_k8"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eBc_k8"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eBc_k8"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "fL_k8"
+   ],
+   "key": "SENDER",
+   "value": "fixed"
+  },
+  {
+   "arms": [
+    "fL_k8"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "fL_k8"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "fL_k8"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "fL_k8"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "fL_k8"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "fL_k8"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "fF_k8"
+   ],
+   "key": "SENDER",
+   "value": "fixed"
+  },
+  {
+   "arms": [
+    "fF_k8"
+   ],
+   "key": "DEC",
+   "value": "F"
+  },
+  {
+   "arms": [
+    "fF_k8"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "fF_k8"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "fF_k8"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "fF_k8"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "fF_k8"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "n0_k8"
+   ],
+   "key": "SENDER",
+   "value": "none"
+  },
+  {
+   "arms": [
+    "n0_k8"
+   ],
+   "key": "DEC",
+   "value": "-"
+  },
+  {
+   "arms": [
+    "n0_k8"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "n0_k8"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "n0_k8"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "n0_k8"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "n0_k8"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eI_k4"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eI_k4"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eI_k4"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eI_k4"
+   ],
+   "key": "K",
+   "value": 4
+  },
+  {
+   "arms": [
+    "eI_k4"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eI_k4"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eI_k4"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eL_k4"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eL_k4"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "eL_k4"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eL_k4"
+   ],
+   "key": "K",
+   "value": 4
+  },
+  {
+   "arms": [
+    "eL_k4"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eL_k4"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eL_k4"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eB_k4"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eB_k4"
+   ],
+   "key": "DEC",
+   "value": "B"
+  },
+  {
+   "arms": [
+    "eB_k4"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eB_k4"
+   ],
+   "key": "K",
+   "value": 4
+  },
+  {
+   "arms": [
+    "eB_k4"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eB_k4"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eB_k4"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eIc_k4"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eIc_k4"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eIc_k4"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eIc_k4"
+   ],
+   "key": "K",
+   "value": 4
+  },
+  {
+   "arms": [
+    "eIc_k4"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eIc_k4"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eIc_k4"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eLc_k4"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eLc_k4"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "eLc_k4"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eLc_k4"
+   ],
+   "key": "K",
+   "value": 4
+  },
+  {
+   "arms": [
+    "eLc_k4"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eLc_k4"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eLc_k4"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eBc_k4"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eBc_k4"
+   ],
+   "key": "DEC",
+   "value": "B"
+  },
+  {
+   "arms": [
+    "eBc_k4"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eBc_k4"
+   ],
+   "key": "K",
+   "value": 4
+  },
+  {
+   "arms": [
+    "eBc_k4"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eBc_k4"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eBc_k4"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eI_k16"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eI_k16"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eI_k16"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eI_k16"
+   ],
+   "key": "K",
+   "value": 16
+  },
+  {
+   "arms": [
+    "eI_k16"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eI_k16"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eI_k16"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eL_k16"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eL_k16"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "eL_k16"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eL_k16"
+   ],
+   "key": "K",
+   "value": 16
+  },
+  {
+   "arms": [
+    "eL_k16"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eL_k16"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eL_k16"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eB_k16"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eB_k16"
+   ],
+   "key": "DEC",
+   "value": "B"
+  },
+  {
+   "arms": [
+    "eB_k16"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eB_k16"
+   ],
+   "key": "K",
+   "value": 16
+  },
+  {
+   "arms": [
+    "eB_k16"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eB_k16"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eB_k16"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eIc_k16"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eIc_k16"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eIc_k16"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eIc_k16"
+   ],
+   "key": "K",
+   "value": 16
+  },
+  {
+   "arms": [
+    "eIc_k16"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eIc_k16"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eIc_k16"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eLc_k16"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eLc_k16"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "eLc_k16"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eLc_k16"
+   ],
+   "key": "K",
+   "value": 16
+  },
+  {
+   "arms": [
+    "eLc_k16"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eLc_k16"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eLc_k16"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  },
+  {
+   "arms": [
+    "eBc_k16"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eBc_k16"
+   ],
+   "key": "DEC",
+   "value": "B"
+  },
+  {
+   "arms": [
+    "eBc_k16"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eBc_k16"
+   ],
+   "key": "K",
+   "value": 16
+  },
+  {
+   "arms": [
+    "eBc_k16"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eBc_k16"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eBc_k16"
+   ],
+   "key": "DELTA_F",
+   "value": 0.5
+  }
+ ],
+ "differ": [
+  [
+   "eI_k4",
+   "eIc_k4"
+  ],
+  [
+   "eL_k4",
+   "eLc_k4"
+  ],
+  [
+   "eB_k4",
+   "eBc_k4"
+  ],
+  [
+   "eI_k4",
+   "eL_k4"
+  ],
+  [
+   "eL_k4",
+   "eB_k4"
+  ],
+  [
+   "eI_k8",
+   "eIc_k8"
+  ],
+  [
+   "eL_k8",
+   "eLc_k8"
+  ],
+  [
+   "eB_k8",
+   "eBc_k8"
+  ],
+  [
+   "eI_k8",
+   "eL_k8"
+  ],
+  [
+   "eL_k8",
+   "eB_k8"
+  ],
+  [
+   "eI_k16",
+   "eIc_k16"
+  ],
+  [
+   "eL_k16",
+   "eLc_k16"
+  ],
+  [
+   "eB_k16",
+   "eBc_k16"
+  ],
+  [
+   "eI_k16",
+   "eL_k16"
+  ],
+  [
+   "eL_k16",
+   "eB_k16"
+  ],
+  [
+   "fL_k8",
+   "fF_k8"
+  ],
+  [
+   "fL_k8",
+   "n0_k8"
+  ],
+  [
+   "eIc_k8",
+   "n0_k8"
+  ],
+  [
+   "eLc_k8",
+   "n0_k8"
+  ],
+  [
+   "eI_k4",
+   "eI_k8"
+  ],
+  [
+   "eI_k8",
+   "eI_k16"
+  ]
+ ],
+ "max_identical_frac": 0.0
+}

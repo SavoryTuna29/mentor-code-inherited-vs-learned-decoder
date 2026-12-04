@@ -1,0 +1,707 @@
+{
+ "runs": {
+  "eI_L240": [
+   "e1k_eI_L240_b49_?"
+  ],
+  "eIc_L240": [
+   "e1k_eIc_L240_b49_?"
+  ],
+  "eL_L240": [
+   "e1k_eL_L240_b49_?"
+  ],
+  "eLc_L240": [
+   "e1k_eLc_L240_b49_?"
+  ],
+  "fL_L240": [
+   "e1k_fL_L240_b49_?"
+  ],
+  "n0_L240": [
+   "e1k_n0_L240_b49_?"
+  ],
+  "eI_L320": [
+   "e1k_eI_L320_b49_?"
+  ],
+  "eIc_L320": [
+   "e1k_eIc_L320_b49_?"
+  ],
+  "eL_L320": [
+   "e1k_eL_L320_b49_?"
+  ],
+  "eLc_L320": [
+   "e1k_eLc_L320_b49_?"
+  ],
+  "fL_L320": [
+   "e1k_fL_L320_b49_?"
+  ],
+  "n0_L320": [
+   "e1k_n0_L320_b49_?"
+  ]
+ },
+ "arm_tokens": {
+  "eI_L240": [
+   "e1k_eI_L240_b49_"
+  ],
+  "eIc_L240": [
+   "e1k_eIc_L240_b49_"
+  ],
+  "eL_L240": [
+   "e1k_eL_L240_b49_"
+  ],
+  "eLc_L240": [
+   "e1k_eLc_L240_b49_"
+  ],
+  "fL_L240": [
+   "e1k_fL_L240_b49_"
+  ],
+  "n0_L240": [
+   "e1k_n0_L240_b49_"
+  ],
+  "eI_L320": [
+   "e1k_eI_L320_b49_"
+  ],
+  "eIc_L320": [
+   "e1k_eIc_L320_b49_"
+  ],
+  "eL_L320": [
+   "e1k_eL_L320_b49_"
+  ],
+  "eLc_L320": [
+   "e1k_eLc_L320_b49_"
+  ],
+  "fL_L320": [
+   "e1k_fL_L320_b49_"
+  ],
+  "n0_L320": [
+   "e1k_n0_L320_b49_"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "eI_L240"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eI_L240"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eI_L240"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eI_L240"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eI_L240"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eI_L240"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eI_L240"
+   ],
+   "key": "LIFE",
+   "value": 240
+  },
+  {
+   "arms": [
+    "eIc_L240"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eIc_L240"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eIc_L240"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eIc_L240"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eIc_L240"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eIc_L240"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eIc_L240"
+   ],
+   "key": "LIFE",
+   "value": 240
+  },
+  {
+   "arms": [
+    "eL_L240"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eL_L240"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "eL_L240"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eL_L240"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eL_L240"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eL_L240"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eL_L240"
+   ],
+   "key": "LIFE",
+   "value": 240
+  },
+  {
+   "arms": [
+    "eLc_L240"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eLc_L240"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "eLc_L240"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eLc_L240"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eLc_L240"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eLc_L240"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eLc_L240"
+   ],
+   "key": "LIFE",
+   "value": 240
+  },
+  {
+   "arms": [
+    "fL_L240"
+   ],
+   "key": "SENDER",
+   "value": "fixed"
+  },
+  {
+   "arms": [
+    "fL_L240"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "fL_L240"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "fL_L240"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "fL_L240"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "fL_L240"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "fL_L240"
+   ],
+   "key": "LIFE",
+   "value": 240
+  },
+  {
+   "arms": [
+    "n0_L240"
+   ],
+   "key": "SENDER",
+   "value": "none"
+  },
+  {
+   "arms": [
+    "n0_L240"
+   ],
+   "key": "DEC",
+   "value": "-"
+  },
+  {
+   "arms": [
+    "n0_L240"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "n0_L240"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "n0_L240"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "n0_L240"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "n0_L240"
+   ],
+   "key": "LIFE",
+   "value": 240
+  },
+  {
+   "arms": [
+    "eI_L320"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eI_L320"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eI_L320"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eI_L320"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eI_L320"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eI_L320"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eI_L320"
+   ],
+   "key": "LIFE",
+   "value": 320
+  },
+  {
+   "arms": [
+    "eIc_L320"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eIc_L320"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eIc_L320"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eIc_L320"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eIc_L320"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eIc_L320"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eIc_L320"
+   ],
+   "key": "LIFE",
+   "value": 320
+  },
+  {
+   "arms": [
+    "eL_L320"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eL_L320"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "eL_L320"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eL_L320"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eL_L320"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eL_L320"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eL_L320"
+   ],
+   "key": "LIFE",
+   "value": 320
+  },
+  {
+   "arms": [
+    "eLc_L320"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eLc_L320"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "eLc_L320"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eLc_L320"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eLc_L320"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "eLc_L320"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "eLc_L320"
+   ],
+   "key": "LIFE",
+   "value": 320
+  },
+  {
+   "arms": [
+    "fL_L320"
+   ],
+   "key": "SENDER",
+   "value": "fixed"
+  },
+  {
+   "arms": [
+    "fL_L320"
+   ],
+   "key": "DEC",
+   "value": "L"
+  },
+  {
+   "arms": [
+    "fL_L320"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "fL_L320"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "fL_L320"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "fL_L320"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "fL_L320"
+   ],
+   "key": "LIFE",
+   "value": 320
+  },
+  {
+   "arms": [
+    "n0_L320"
+   ],
+   "key": "SENDER",
+   "value": "none"
+  },
+  {
+   "arms": [
+    "n0_L320"
+   ],
+   "key": "DEC",
+   "value": "-"
+  },
+  {
+   "arms": [
+    "n0_L320"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "n0_L320"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "n0_L320"
+   ],
+   "key": "ETA",
+   "value": 0.02
+  },
+  {
+   "arms": [
+    "n0_L320"
+   ],
+   "key": "TARGET",
+   "value": "own"
+  },
+  {
+   "arms": [
+    "n0_L320"
+   ],
+   "key": "LIFE",
+   "value": 320
+  }
+ ],
+ "differ": [
+  [
+   "eI_L240",
+   "eIc_L240"
+  ],
+  [
+   "eL_L240",
+   "eLc_L240"
+  ],
+  [
+   "eI_L240",
+   "eL_L240"
+  ],
+  [
+   "fL_L240",
+   "n0_L240"
+  ],
+  [
+   "eI_L320",
+   "eIc_L320"
+  ],
+  [
+   "eL_L320",
+   "eLc_L320"
+  ],
+  [
+   "eI_L320",
+   "eL_L320"
+  ],
+  [
+   "fL_L320",
+   "n0_L320"
+  ],
+  [
+   "eL_L240",
+   "eL_L320"
+  ]
+ ],
+ "max_identical_frac": 0.0
+}

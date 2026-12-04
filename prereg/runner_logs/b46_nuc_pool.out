@@ -1,0 +1,112 @@
+22:58:48 remote pool start: 54 jobs 
+22:58:49 start e1k_eI_L40_b46_0 cpu on nucbox (free 10.6 GB) commit f0204201  threads=1
+23:00:10 done e1k_eI_L40_b46_0 on nucbox 1.4 min
+23:00:23 checkout sync nucbox b1c82702 want b1c82702 OK
+23:00:23 start e1k_eI_L40_b46_1 cpu on nucbox (free 10.6 GB) commit b1c82702  threads=1
+23:01:44 done e1k_eI_L40_b46_1 on nucbox 1.4 min
+23:01:55 start e1k_eI_L40_b46_2 cpu on nucbox (free 10.6 GB) commit b1c82702  threads=1
+23:03:16 done e1k_eI_L40_b46_2 on nucbox 1.4 min
+23:03:27 start e1k_eIc_L40_b46_0 cpu on nucbox (free 10.6 GB) commit b1c82702  threads=1
+23:04:48 done e1k_eIc_L40_b46_0 on nucbox 1.4 min
+23:04:59 start e1k_eIc_L40_b46_1 cpu on nucbox (free 10.6 GB) commit b1c82702  threads=1
+23:06:20 done e1k_eIc_L40_b46_1 on nucbox 1.4 min
+23:06:31 start e1k_eIc_L40_b46_2 cpu on nucbox (free 10.6 GB) commit b1c82702  threads=1
+23:07:52 done e1k_eIc_L40_b46_2 on nucbox 1.4 min
+23:08:05 checkout sync nucbox 2458ce6a want 2458ce6a OK
+23:08:05 start e1k_eL_L40_b46_0 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:09:36 done e1k_eL_L40_b46_0 on nucbox 1.5 min
+23:09:37 start e1k_eL_L40_b46_1 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:11:08 done e1k_eL_L40_b46_1 on nucbox 1.5 min
+23:11:09 start e1k_eL_L40_b46_2 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:12:40 done e1k_eL_L40_b46_2 on nucbox 1.5 min
+23:12:41 start e1k_eLc_L40_b46_0 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:14:12 done e1k_eLc_L40_b46_0 on nucbox 1.5 min
+23:14:13 start e1k_eLc_L40_b46_1 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:15:44 done e1k_eLc_L40_b46_1 on nucbox 1.5 min
+23:15:45 start e1k_eLc_L40_b46_2 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:17:16 done e1k_eLc_L40_b46_2 on nucbox 1.5 min
+23:17:17 start e1k_fL_L40_b46_0 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:18:48 done e1k_fL_L40_b46_0 on nucbox 1.5 min
+23:18:49 start e1k_fL_L40_b46_1 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:20:21 done e1k_fL_L40_b46_1 on nucbox 1.5 min
+23:20:21 start e1k_fL_L40_b46_2 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:21:53 done e1k_fL_L40_b46_2 on nucbox 1.5 min
+23:21:54 start e1k_n0_L40_b46_0 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:22:55 done e1k_n0_L40_b46_0 on nucbox 1.0 min
+23:23:26 start e1k_n0_L40_b46_1 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:24:29 done e1k_n0_L40_b46_1 on nucbox 1.0 min
+23:25:00 start e1k_n0_L40_b46_2 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:26:01 done e1k_n0_L40_b46_2 on nucbox 1.0 min
+23:26:32 start e1k_eI_L80_b46_0 cpu on nucbox (free 10.6 GB) commit 2458ce6a  threads=1
+23:28:03 start e1k_eI_L80_b46_1 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:29:34 start e1k_eI_L80_b46_2 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:29:45 done e1k_eI_L80_b46_0 on nucbox 3.2 min
+23:31:07 start e1k_eIc_L80_b46_0 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:32:18 done e1k_eI_L80_b46_1 on nucbox 4.3 min
+23:32:39 start e1k_eIc_L80_b46_1 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:33:11 done e1k_eI_L80_b46_2 on nucbox 3.6 min
+23:34:12 start e1k_eIc_L80_b46_2 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:34:54 done e1k_eIc_L80_b46_0 on nucbox 3.8 min
+23:35:45 start e1k_eL_L80_b46_0 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:36:36 done e1k_eIc_L80_b46_1 on nucbox 3.9 min
+23:37:17 start e1k_eL_L80_b46_1 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:38:20 done e1k_eIc_L80_b46_2 on nucbox 4.1 min
+23:38:51 start e1k_eL_L80_b46_2 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:39:52 done e1k_eL_L80_b46_0 on nucbox 4.1 min
+23:40:23 start e1k_eLc_L80_b46_0 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:41:25 done e1k_eL_L80_b46_1 on nucbox 4.1 min
+23:41:56 start e1k_eLc_L80_b46_1 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:42:57 done e1k_eL_L80_b46_2 on nucbox 4.1 min
+23:43:29 start e1k_eLc_L80_b46_2 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:44:30 done e1k_eLc_L80_b46_0 on nucbox 4.1 min
+23:45:01 start e1k_fL_L80_b46_0 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:45:42 done e1k_eLc_L80_b46_1 on nucbox 3.8 min
+23:46:34 start e1k_fL_L80_b46_1 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:47:35 done e1k_eLc_L80_b46_2 on nucbox 4.1 min
+23:48:06 start e1k_fL_L80_b46_2 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:49:28 done e1k_fL_L80_b46_0 on nucbox 4.4 min
+23:49:39 start e1k_n0_L80_b46_0 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:50:30 done e1k_fL_L80_b46_1 on nucbox 3.9 min
+23:51:12 start e1k_n0_L80_b46_1 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:52:03 done e1k_fL_L80_b46_2 on nucbox 3.9 min
+23:52:34 done e1k_n0_L80_b46_0 on nucbox 2.9 min
+23:52:45 start e1k_n0_L80_b46_2 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:53:47 done e1k_n0_L80_b46_1 on nucbox 2.6 min
+23:54:18 start e1k_eI_L160_b46_0 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:55:29 done e1k_n0_L80_b46_2 on nucbox 2.7 min
+23:55:50 start e1k_eI_L160_b46_1 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:57:22 start e1k_eI_L160_b46_2 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+23:58:53 start e1k_eIc_L160_b46_0 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+00:01:56 done e1k_eI_L160_b46_0 on nucbox 7.6 min
+00:01:57 start e1k_eIc_L160_b46_1 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+00:04:29 done e1k_eI_L160_b46_1 on nucbox 8.6 min
+00:04:30 start e1k_eIc_L160_b46_2 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+00:05:21 done e1k_eI_L160_b46_2 on nucbox 8.0 min
+00:06:03 start e1k_eL_L160_b46_0 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+00:07:14 done e1k_eIc_L160_b46_0 on nucbox 8.4 min
+00:07:36 start e1k_eL_L160_b46_1 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+00:10:28 done e1k_eIc_L160_b46_1 on nucbox 8.5 min
+00:10:29 start e1k_eL_L160_b46_2 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+00:12:41 done e1k_eIc_L160_b46_2 on nucbox 8.2 min
+00:12:42 start e1k_eLc_L160_b46_0 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+00:15:04 done e1k_eL_L160_b46_0 on nucbox 9.0 min
+00:15:05 start e1k_eLc_L160_b46_1 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+00:16:57 done e1k_eL_L160_b46_1 on nucbox 9.4 min
+00:16:58 start e1k_eLc_L160_b46_2 cpu on nucbox (free 10.5 GB) commit 2458ce6a  threads=1
+00:19:50 done e1k_eL_L160_b46_2 on nucbox 9.4 min
+00:19:52 start e1k_fL_L160_b46_0 cpu on nucbox (free 9.7 GB) commit 2458ce6a  threads=1
+00:22:14 done e1k_eLc_L160_b46_0 on nucbox 9.5 min
+00:22:15 start e1k_fL_L160_b46_1 cpu on nucbox (free 8.9 GB) commit 2458ce6a  threads=1
+00:24:37 done e1k_eLc_L160_b46_1 on nucbox 9.5 min
+00:24:38 start e1k_fL_L160_b46_2 cpu on nucbox (free 8.1 GB) commit 2458ce6a  threads=1
+00:26:20 done e1k_eLc_L160_b46_2 on nucbox 9.4 min
+00:26:21 start e1k_n0_L160_b46_0 cpu on nucbox (free 6.2 GB) commit 2458ce6a  threads=1
+00:29:24 done e1k_fL_L160_b46_0 on nucbox 9.5 min
+00:29:25 start e1k_n0_L160_b46_1 cpu on nucbox (free 6.2 GB) commit 2458ce6a  threads=1
+00:31:47 done e1k_fL_L160_b46_1 on nucbox 9.5 min
+00:31:48 start e1k_n0_L160_b46_2 cpu on nucbox (free 10.2 GB) commit 2458ce6a  threads=1
+00:32:49 done e1k_n0_L160_b46_0 on nucbox 6.5 min
+00:34:01 done e1k_fL_L160_b46_2 on nucbox 9.4 min
+00:35:43 done e1k_n0_L160_b46_1 on nucbox 6.3 min
+00:36:54 done e1k_n0_L160_b46_2 on nucbox 5.1 min
+00:37:04 ACCOUNT submitted 54 | completed 54 {'nucbox': 54} | failed 0 | missing 0
