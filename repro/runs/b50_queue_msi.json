@@ -1,0 +1,887 @@
+[
+ {
+  "out": "e1m_eI_TO_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eI_TO_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eI_TO_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_TO_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_TO_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_TO_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_TO_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_TO_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_TO_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eI_TR_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eI_TR_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eI_TR_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_TR_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_TR_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_TR_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_TR_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_TR_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_TR_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "trial",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eI_BO_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eI_BO_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eI_BO_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_BO_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_BO_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_BO_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_BO_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_BO_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_BO_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "offers",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eI_BR_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eI_BR_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eI_BR_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eI",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_BR_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_BR_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_eIc_BR_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "eIc",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_BR_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_BR_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_fF_BR_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "fF",
+   "--k",
+   "8",
+   "--freq",
+   "birth",
+   "--content",
+   "rule",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_n0_b50_0",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "n0",
+   "--k",
+   "8",
+   "--tags",
+   "_b50s00,_b50s01,_b50s02,_b50s03,_b50s04,_b50s05,_b50s06,_b50s07,_b50s08,_b50s09",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_n0_b50_1",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "n0",
+   "--k",
+   "8",
+   "--tags",
+   "_b50s10,_b50s11,_b50s12,_b50s13,_b50s14,_b50s15,_b50s16,_b50s17,_b50s18,_b50s19",
+   "--gens",
+   "400"
+  ]
+ },
+ {
+  "out": "e1m_n0_b50_2",
+  "script": "e1m_ratchet.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "n0",
+   "--k",
+   "8",
+   "--tags",
+   "_b50s20,_b50s21,_b50s22,_b50s23,_b50s24,_b50s25,_b50s26,_b50s27,_b50s28,_b50s29",
+   "--gens",
+   "400"
+  ]
+ }
+]

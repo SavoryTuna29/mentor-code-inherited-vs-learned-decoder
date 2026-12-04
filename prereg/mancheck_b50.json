@@ -1,0 +1,648 @@
+{
+ "runs": {
+  "eI_TO": [
+   "e1m_eI_TO_b50_?"
+  ],
+  "eIc_TO": [
+   "e1m_eIc_TO_b50_?"
+  ],
+  "fF_TO": [
+   "e1m_fF_TO_b50_?"
+  ],
+  "eI_TR": [
+   "e1m_eI_TR_b50_?"
+  ],
+  "eIc_TR": [
+   "e1m_eIc_TR_b50_?"
+  ],
+  "fF_TR": [
+   "e1m_fF_TR_b50_?"
+  ],
+  "eI_BO": [
+   "e1m_eI_BO_b50_?"
+  ],
+  "eIc_BO": [
+   "e1m_eIc_BO_b50_?"
+  ],
+  "fF_BO": [
+   "e1m_fF_BO_b50_?"
+  ],
+  "eI_BR": [
+   "e1m_eI_BR_b50_?"
+  ],
+  "eIc_BR": [
+   "e1m_eIc_BR_b50_?"
+  ],
+  "fF_BR": [
+   "e1m_fF_BR_b50_?"
+  ],
+  "n0": [
+   "e1m_n0_b50_?"
+  ]
+ },
+ "arm_tokens": {
+  "eI_TO": [
+   "e1m_eI_TO_b50_"
+  ],
+  "eIc_TO": [
+   "e1m_eIc_TO_b50_"
+  ],
+  "fF_TO": [
+   "e1m_fF_TO_b50_"
+  ],
+  "eI_TR": [
+   "e1m_eI_TR_b50_"
+  ],
+  "eIc_TR": [
+   "e1m_eIc_TR_b50_"
+  ],
+  "fF_TR": [
+   "e1m_fF_TR_b50_"
+  ],
+  "eI_BO": [
+   "e1m_eI_BO_b50_"
+  ],
+  "eIc_BO": [
+   "e1m_eIc_BO_b50_"
+  ],
+  "fF_BO": [
+   "e1m_fF_BO_b50_"
+  ],
+  "eI_BR": [
+   "e1m_eI_BR_b50_"
+  ],
+  "eIc_BR": [
+   "e1m_eIc_BR_b50_"
+  ],
+  "fF_BR": [
+   "e1m_fF_BR_b50_"
+  ],
+  "n0": [
+   "e1m_n0_b50_"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "eI_TO"
+   ],
+   "key": "FREQ",
+   "value": "trial"
+  },
+  {
+   "arms": [
+    "eI_TO"
+   ],
+   "key": "CONTENT",
+   "value": "offers"
+  },
+  {
+   "arms": [
+    "eI_TO"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eI_TO"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eI_TO"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eI_TO"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eIc_TO"
+   ],
+   "key": "FREQ",
+   "value": "trial"
+  },
+  {
+   "arms": [
+    "eIc_TO"
+   ],
+   "key": "CONTENT",
+   "value": "offers"
+  },
+  {
+   "arms": [
+    "eIc_TO"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eIc_TO"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eIc_TO"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eIc_TO"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "fF_TO"
+   ],
+   "key": "FREQ",
+   "value": "trial"
+  },
+  {
+   "arms": [
+    "fF_TO"
+   ],
+   "key": "CONTENT",
+   "value": "offers"
+  },
+  {
+   "arms": [
+    "fF_TO"
+   ],
+   "key": "SENDER",
+   "value": "fixed"
+  },
+  {
+   "arms": [
+    "fF_TO"
+   ],
+   "key": "DEC",
+   "value": "F"
+  },
+  {
+   "arms": [
+    "fF_TO"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "fF_TO"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eI_TR"
+   ],
+   "key": "FREQ",
+   "value": "trial"
+  },
+  {
+   "arms": [
+    "eI_TR"
+   ],
+   "key": "CONTENT",
+   "value": "rule"
+  },
+  {
+   "arms": [
+    "eI_TR"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eI_TR"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eI_TR"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eI_TR"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eIc_TR"
+   ],
+   "key": "FREQ",
+   "value": "trial"
+  },
+  {
+   "arms": [
+    "eIc_TR"
+   ],
+   "key": "CONTENT",
+   "value": "rule"
+  },
+  {
+   "arms": [
+    "eIc_TR"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eIc_TR"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eIc_TR"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eIc_TR"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "fF_TR"
+   ],
+   "key": "FREQ",
+   "value": "trial"
+  },
+  {
+   "arms": [
+    "fF_TR"
+   ],
+   "key": "CONTENT",
+   "value": "rule"
+  },
+  {
+   "arms": [
+    "fF_TR"
+   ],
+   "key": "SENDER",
+   "value": "fixed"
+  },
+  {
+   "arms": [
+    "fF_TR"
+   ],
+   "key": "DEC",
+   "value": "F"
+  },
+  {
+   "arms": [
+    "fF_TR"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "fF_TR"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eI_BO"
+   ],
+   "key": "FREQ",
+   "value": "birth"
+  },
+  {
+   "arms": [
+    "eI_BO"
+   ],
+   "key": "CONTENT",
+   "value": "offers"
+  },
+  {
+   "arms": [
+    "eI_BO"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eI_BO"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eI_BO"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eI_BO"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eIc_BO"
+   ],
+   "key": "FREQ",
+   "value": "birth"
+  },
+  {
+   "arms": [
+    "eIc_BO"
+   ],
+   "key": "CONTENT",
+   "value": "offers"
+  },
+  {
+   "arms": [
+    "eIc_BO"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eIc_BO"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eIc_BO"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eIc_BO"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "fF_BO"
+   ],
+   "key": "FREQ",
+   "value": "birth"
+  },
+  {
+   "arms": [
+    "fF_BO"
+   ],
+   "key": "CONTENT",
+   "value": "offers"
+  },
+  {
+   "arms": [
+    "fF_BO"
+   ],
+   "key": "SENDER",
+   "value": "fixed"
+  },
+  {
+   "arms": [
+    "fF_BO"
+   ],
+   "key": "DEC",
+   "value": "F"
+  },
+  {
+   "arms": [
+    "fF_BO"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "fF_BO"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eI_BR"
+   ],
+   "key": "FREQ",
+   "value": "birth"
+  },
+  {
+   "arms": [
+    "eI_BR"
+   ],
+   "key": "CONTENT",
+   "value": "rule"
+  },
+  {
+   "arms": [
+    "eI_BR"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eI_BR"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eI_BR"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "eI_BR"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "eIc_BR"
+   ],
+   "key": "FREQ",
+   "value": "birth"
+  },
+  {
+   "arms": [
+    "eIc_BR"
+   ],
+   "key": "CONTENT",
+   "value": "rule"
+  },
+  {
+   "arms": [
+    "eIc_BR"
+   ],
+   "key": "SENDER",
+   "value": "evo"
+  },
+  {
+   "arms": [
+    "eIc_BR"
+   ],
+   "key": "DEC",
+   "value": "I"
+  },
+  {
+   "arms": [
+    "eIc_BR"
+   ],
+   "key": "KEY",
+   "value": 1
+  },
+  {
+   "arms": [
+    "eIc_BR"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "fF_BR"
+   ],
+   "key": "FREQ",
+   "value": "birth"
+  },
+  {
+   "arms": [
+    "fF_BR"
+   ],
+   "key": "CONTENT",
+   "value": "rule"
+  },
+  {
+   "arms": [
+    "fF_BR"
+   ],
+   "key": "SENDER",
+   "value": "fixed"
+  },
+  {
+   "arms": [
+    "fF_BR"
+   ],
+   "key": "DEC",
+   "value": "F"
+  },
+  {
+   "arms": [
+    "fF_BR"
+   ],
+   "key": "KEY",
+   "value": 0
+  },
+  {
+   "arms": [
+    "fF_BR"
+   ],
+   "key": "K",
+   "value": 8
+  },
+  {
+   "arms": [
+    "n0"
+   ],
+   "key": "SENDER",
+   "value": "none"
+  }
+ ],
+ "differ": [
+  [
+   "eI_TO",
+   "eIc_TO"
+  ],
+  [
+   "eI_TR",
+   "eIc_TR"
+  ],
+  [
+   "eI_BO",
+   "eIc_BO"
+  ],
+  [
+   "eI_BR",
+   "eIc_BR"
+  ],
+  [
+   "fF_TO",
+   "n0"
+  ],
+  [
+   "fF_TR",
+   "n0"
+  ],
+  [
+   "fF_BO",
+   "n0"
+  ],
+  [
+   "fF_BR",
+   "n0"
+  ],
+  [
+   "eI_TO",
+   "eI_TR"
+  ],
+  [
+   "eI_TO",
+   "eI_BO"
+  ],
+  [
+   "eI_TR",
+   "eI_BR"
+  ],
+  [
+   "eIc_TR",
+   "eIc_BR"
+  ]
+ ],
+ "max_identical_frac": 0.0
+}

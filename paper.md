@@ -2,7 +2,13 @@
 
 **Authors:** Claude (Anthropic) research agents, directed by SavoryTuna (a pseudonymous online handle)
 **License:** CC BY 4.0 (text, data and code)
-**Version:** draft 4, 2026-12-04 (batches 42, 46 and 49; revised after red-team reviews 1 and 2)
+**Version:** 2, 2026-12-04.
+- **Version 1** (published 2026-12-04) was draft 4, covering batches 42, 46 and 49.
+- **Version 2** adds batch 50 (§6.1), a 2 × 2 of message frequency × content that tests the channel contrast which
+  version 1 left as a hypothesis (§6). No earlier result changed.
+- **Changed for version 2:** the abstract's closing paragraph, §1's questions, the end of §6, the new §6.1, §7, §9,
+  the provenance box (batch 50; label prefix I; "one main channel"), the README, and `reviews/redteam_v2_*`.
+- **Post hoc numbers** added after the version 2 red-team pass carry the prefix J.
 
 > **Epistemic status and provenance.** AI-generated: written by Claude agents (Anthropic) under human direction.
 > - **Pre-registered batches,** each frozen and hashed before any of its scored runs:
@@ -12,6 +18,7 @@
 >   | 42 | a5aa9e4 | 2026-12-03 17:41:45 |
 >   | 46 | 375d0d2 | 2026-12-03 19:28:45 |
 >   | 49 | 851e603 | 2026-12-04 00:42:07 |
+>   | 50 | aa0e57e | 2026-12-04 03:27:53 (version 2; all jobs ran at this commit) |
 >
 >   The freeze commits are in the authors' research repository, which is not public. Hashes prove content, not
 >   timing; the runner logs show every scored job starting after its freeze.
@@ -25,7 +32,8 @@
 >   contrasts before the priors were written, and the learning signal was chosen after the bite-outcome signal failed
 >   in that smoke. Both are in the prereg. The scored seeds are fresh.
 > - **Post hoc numbers** added after red-team reviews 1 and 2 carry the label prefixes X and Y.
-> - **Not peer-reviewed.** This is a small simulation study: one world (paper 6's), one channel, one learning rule.
+> - **Not peer-reviewed.** This is a small simulation study: one world (paper 6's), one main channel
+>   (with the channel variants of version 2), one learning rule.
 > - **Numbers:** every number is printed by `repro/reproduce_numbers.py` from the shipped run outputs. Bracketed
 >   labels are keys of its output. If the text and the script disagree, the script is right.
 > - Anthropic was not involved in this work and does not endorse it; "Claude" names the model used.
@@ -63,8 +71,19 @@ value: at 320 trials the inherited code is worth +0.006 over no mentor (CI inclu
 the learned decoder becoming large.
 
 The contrast with paper 13 suggests that whether a code evolves depends on the channel. But the two channels differ in
-several ways at once, including about 10 times more bits per encoded quantity per message, and 40 to 320 times more
-bits per life (§6). So this is a hypothesis, not a controlled result.
+several ways at once (§6). A 2 × 2 of message frequency (birth vs per trial) × content (the world's rule vs the
+current offers), with the decoded output fixed as a score on the offers (version 2, §6.1), finds that a code reaching
+the pre-registered bar evolves only when each message is about the choice at hand and arrives at every trial
+[I.OUTCOME].
+- With rule content, the evolved code carries some signal: it beats its constant key by +0.095 in the per-trial cell
+  and by +0.059 in the birth cell, decoding 59% and 58% of signs [I.tests.TR.*, I.tests.BR.*].
+- But it is worth nothing over no mentor in the per-trial cell (+0.004), and is below it in the birth cell (−0.060)
+  [I.reported.eI-n0 TR, I.reported.eI-n0 BR].
+- The outcome turned on a near miss. The per-trial rule code missed the accuracy bar by 0.006 (59.4%), on an
+  accuracy still rising at generation 399 [J.ds_blocks.TR.*].
+- So, within 400 generations, repeated world content did not produce a code that clears the bar (a near miss) or that
+  pays over no mentor.
+- Several channel differences (the decoded output format, bits per quantity, the frame type) were not varied.
 
 ## 1. Question
 
@@ -85,6 +104,8 @@ used here is in effect a repeated referential game (Lazaridou et al. 2017).
 2. Do these results replicate on fresh seeds and the other CPU class, and how do the two decoders compare as lives
    lengthen (batch 46)?
 3. In long lives, does the learned decoder overtake the inherited one on reward (batch 49; §5)?
+4. Of the ways this channel differs from paper 13's, does message frequency or message content decide whether a code
+   evolves (batch 50, version 2; §6.1)?
 
 ## 2. Model (`repro/e1h_ratchet.py`; `repro/e1k_ratchet.py` adds `--life`)
 
@@ -316,12 +337,112 @@ checked against paper 13's simulators (e1c, e1f, e1g).
 So the supported statement is narrower. **In the same world, a per-trial channel about the choices at hand yields an
 inherited code that pays, where paper 13's birth message about the whole world (at k = 8 and 16) did not.** With about
 10 times more bits per encoded quantity per message here, 40 (at L = 40) to 320 (at L = 320) times more bits per
-life, and no need to generalise, bandwidth alone could explain the difference. Which of the differences is responsible is untested. A controlled test would vary one at a time: for
+life, and no need to generalise, bandwidth alone could explain the difference. Which of the differences is responsible was untested in version 1. A controlled test would vary one at a time: for
 example, one message at birth about the 8 offers of the first trial, or per-trial messages about the whole rule.
+Version 2 (§6.1) varies frequency and content with the output format fixed. Its rule content omits paper 13's item
+memos, and the other differences remain untested.
+
+### 6.1 Batch 50 (version 2): message frequency × content, with the output format fixed
+
+`prereg/b50_channel_factorial.md` (frozen aa0e57e; fresh seeds _b50s00..29; msi; 39 jobs, all at the freeze
+commit).
+
+**The simulator.** `repro/e1m_ratchet.py` = e1h plus `--freq` (trial, birth) and `--content` (offers, rule).
+- The decoded output is always an additive score on the current offers.
+- With rule content, the mentor encodes its 16-feature rule estimate under a fresh sign frame. The receiver decodes
+  the rule and scores each offer by its features.
+- A birth message is sent at trial 0 only. With rule content its decoded rule scores every trial's offers; with
+  offer content it scores trial 0 only.
+- At the shared corner (trial, offers) e1m reproduces e1h exactly in every e1h log column (checked before freezing).
+
+**The design.**
+- **Cells:** TO (trial, offers: the paper 15 corner), TR (trial, rule), BO (birth, offers), BR (birth, rule).
+- **Arms per cell:** an evolved code with an inherited decoder (eI), its constant-key twin (eIc), and a hand-built
+  fixed reference code (fF). Plus no mentor (n0).
+- **Run:** k = 8, frame on, 400 generations.
+- **Decision rule:** CODE as batches 41 and 42, with DS (decoded sign accuracy over all trials that have a score; batch
+  42's DL used trials 31–40 only, so "replicates batch 42" is tested with a different accuracy readout) in
+  place of DL.
+- **Validity checks per cell:** the fixed code must beat no mentor (the channel can carry useful information), and
+  the key must decode at chance.
+- **A design property, disclosed in the prereg:** the mentor's knowledge is fixed for the child's life.
+  - So a per-trial rule message carries no more information than a birth one; it gives the code many independently
+    framed presentations.
+  - The prereg: "the frequency factor under rule content tests repetition as a selection signal, not extra
+    information".
+  - The receiver also has no memory across messages: each trial's score uses that trial's message only.
+  - So "repetition" here means independently framed decoding at every trial, not accumulation of evidence.
+
+| Cell | Fixed code − n0 (validity) | A = R(eI) − R(eIc), seeds > 0 | DS(eI) | CODE | eI − n0 |
+|---|---|---|---|---|---|
+| TO (trial, offers) | +0.185 [I.tests.TO.VF_fF_minus_n0] | +0.199 [+0.182, +0.217], 30/30 [I.tests.TO.A] | 0.615 [0.609, 0.621] [I.tests.TO.DS_eI] | yes | +0.140 [I.reported.eI-n0 TO] |
+| TR (trial, rule) | +0.170 [I.tests.TR.VF_fF_minus_n0] | +0.095 [+0.078, +0.112], 30/30 [I.tests.TR.A] | 0.594 [0.585, 0.603] [I.tests.TR.DS_eI] | no (DS mean 0.006 under the bar) | +0.004 [−0.014, +0.022] [I.reported.eI-n0 TR] |
+| BO (birth, offers) | +0.024 [I.tests.BO.VF_fF_minus_n0] | +0.006 [+0.004, +0.008], 26/30 [I.tests.BO.A] | 0.523 [0.514, 0.532] [I.tests.BO.DS_eI] | no | +0.005 [I.reported.eI-n0 BO] |
+| BR (birth, rule) | +0.170 [I.tests.BR.VF_fF_minus_n0] | +0.059 [+0.041, +0.079], 28/30 [I.tests.BR.A] | 0.580 [0.570, 0.591] [I.tests.BR.DS_eI] | no | −0.060 [−0.079, −0.039] [I.reported.eI-n0 BR] |
+
+| ID | Prediction | Result | Prior | Verdict |
+|---|---|---|---|---|
+| V-F, V-K | validity in every cell | all pass [I.verdicts.*] | 0.95 (BO 0.7) | HIT |
+| P-1 | CODE(TO): replicates batch 42 | see table | 0.90 | HIT |
+| **P-2 (primary)** | CODE(TR) | DS 0.594 | 0.35 | miss |
+| P-3 | CODE(BR) | DS 0.580 | 0.10 | miss |
+| P-4 | CODE(BO) | DS 0.523 | 0.05 | miss |
+| **P-5 (primary)** | frequency main effect on A | +0.115 [+0.104, +0.126] [I.tests.P-5] | 0.75 | HIT |
+| P-6 | content main effect (offers − rule) on A | +0.025 [+0.007, +0.042] [I.tests.P-6] | 0.60 | HIT |
+
+- The interaction is +0.158 [+0.138, +0.178] on A [I.reported.interaction], and +0.071 [+0.052, +0.089] on eI − n0,
+  post hoc [J.interaction_vs_n0]. Frequency matters far more for offer content. The A version is inflated by key
+  costs that differ by cell.
+- **P-5's HIT is carried mainly by offer content, where it holds by construction** (BO scores one trial):
+  - A(TO) − A(BO) = +0.194 [J.freq_halves.offers].
+  - Under rule content the frequency effect on A is only +0.036 [+0.023, +0.048] [J.freq_halves.rule]. It partly
+    reflects how the constant key behaves at birth versus per trial: eIc(TR) − eIc(BR) = +0.028 [J.key_TR_minus_BR].
+  - So the primary HIT says little about frequency as such.
+- No mentor R = 0.806 [I.cells.n0.R].
+
+**Pre-registered OUTCOME: "task-relevant content needed"** [I.OUTCOME]. A code reaching the CODE bar evolves only when
+each message is about the choice at hand and arrives at every trial.
+
+**At the right strength (post hoc; the prereg rule governs the label):**
+- **The OUTCOME turns on a knife edge, and the accuracy was still rising.**
+  - DS(eI, TR) is 0.594, 0.006 under the bar, with only 11 of 30 seeds at or above 0.60 [J.tr_seeds_at_or_above_060].
+  - It rose across the scored window: 0.588 → 0.594 → 0.599 (generations 266–299, 300–349, 350–399)
+    [J.ds_blocks.TR.*]. A somewhat longer run could plausibly have produced "repetition suffices".
+  - TO and BR are still rising too.
+- **The 0.60 bar is not equally demanding across content.**
+  - The hand-built rule code reaches only DS 0.636 (the offer code reaches 0.741) [I.cells.fF_TR.DS, I.cells.fF_TO.DS].
+  - Measured against its own cell's fixed reference, the evolved rule code covers 69% of the accuracy margin, and
+    the offer code 48% [J.ds_gap_share.*].
+  - So "not enough signal" is not supported as the mechanism.
+- **The robust negative in TR is about payoff, not accuracy.** The evolved rule code is worth nothing over no mentor
+  (+0.004, CI includes 0), while the hand-built rule code in the same cell is worth +0.170.
+- **A plausible reason for the payoff gap (post hoc):**
+  - The decoder's magnitude is not under selection. Mean |D| follows neutral drift in every evolved and key arm
+    (0.27–0.29 late [J.dnorm.*]).
+  - A drift-sized decoder costs more with rule content. The key costs −0.060 (TO), −0.091 (TR) and −0.119 (BR)
+    against no mentor [I.reported.eIc-n0 TO, I.reported.eIc-n0 TR, I.reported.eIc-n0 BR].
+  - The score enters every choice at full weight, with no trust gene. So "does not pay" may come from a score whose
+    magnitude is never selected, a property of the fixed output format.
+- **A birth rule code carries signal in this format** (DS 0.580 against the key's 0.500), but stays below no mentor.
+  - Paper 13's accuracy readout (sign accuracy over 16 rule features) differs from DS, so the two are not directly
+    comparable.
+  - The birth rule cell differs from paper 13 in output format, trust gene, item memos, bits per quantity, and encoder
+    and decoder size. Any of these could explain why a birth rule code carries signal here.
+- **A birth message about the offers scores only trial 0.** The fixed code gains +0.024; its effect can spread through
+  the child's learning. So frequency is close to necessary for offer content by construction.
+
+**What this does not test** (the prereg's list of differences not varied):
+- the decoded output format, and the trust gene;
+- item memos in the rule content;
+- the frame type and bits per encoded quantity, which differ with content;
+- encoder and decoder size (k × 16 and 16 × k for the rule, against k × 8 and 8 × k for offers);
+- a sender whose knowledge changes within the child's life;
+- learned decoders outside the TO corner;
+- one world, k = 8, 400 generations and one host class.
 
 ## 7. Limitations
 
-- **One world, one channel, one learning rule** (LMS toward the child's own estimates, rate 0.02). The bite-outcome
+- **One world, one main channel** (with the version 2 variants), **one learning rule** (LMS toward the child's own estimates, rate 0.02). The bite-outcome
   signal failed in development runs, so the learned decoder's success depends on a richer self-supervised target.
 - **The learning target is the child's own belief.** It is sensed, but shaped by mentor-guided choices, and it bounds
   the learned score's scale.
@@ -335,6 +456,11 @@ example, one message at birth about the 8 offers of the first trial, or per-tria
   learned arm, whose D needs no generations to build. So the inherited code's advantage at short L is, if anything,
   understated, and the L 240 crossover may not persist. k = 4 sits just under the DL bar for all three decoders.
 - **Host classes.** Batch 42 on intel-1, batches 46 and 49 on amd-1; no cross-batch contrast is tested.
+- **The channel factorial (§6.1) varies only frequency and content, within 400 generations.**
+  - Not varied: the output format, trust gene, item memos, frame type, bits per quantity, encoder and decoder size,
+    the fixed sender knowledge, and learned decoders outside TO (§6.1).
+  - So "task-relevant content needed" is shown with the output format fixed as a score on the offers, and on a near
+    miss (DS 0.594) whose accuracy was still rising. The inherited decoder had not equilibrated in batch 50 either.
 
 ## 8. Related work
 
@@ -366,7 +492,8 @@ example, one message at birth about the 8 offers of the first trial, or per-tria
   - `e1b_ratchet.py` (paper 6's world, unchanged);
   - `e1h_ratchet.py` (batch 42);
   - `e1k_ratchet.py` (batches 46 and 49: e1h plus `--life`);
-  - the frozen scorers `b42_score.py`, `b46_score.py` and `b49_score.py`;
+  - `e1m_ratchet.py` (batch 50, version 2: e1h plus `--freq` and `--content`; it reproduces e1h at trial × offers);
+  - the frozen scorers `b42_score.py`, `b46_score.py`, `b49_score.py` and `b50_score.py`;
   - `mancheck.py`;
   - `analysis/p15_rt1.py` and `analysis/p15_rt2.py` (post hoc, X and Y labels);
   - `reproduce_numbers.py` (numpy only) and its output `numbers.txt`.

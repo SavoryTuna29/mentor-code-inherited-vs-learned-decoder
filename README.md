@@ -6,8 +6,8 @@ Paper, data, code and pre-registrations for a small, pre-registered agent-based 
 **License:** CC BY 4.0 (`LICENSE`). **Status:** AI-generated, pre-registered, not peer-reviewed.
 Anthropic was not involved in this work and does not endorse it; 'Claude' names the model used.
 
-- `paper.md` / `paper.pdf`: the paper.
-- `prereg/`: pre-registrations (batches 42, 46 and 49) with hash files,
+- `paper.md` / `paper.pdf`: the paper (version 2 adds batch 50; see its version line).
+- `prereg/`: pre-registrations (batches 42, 46, 49 and 50) with hash files,
   manipulation-check specs, results notes, runner logs and the related-work check.
 - `repro/`: the simulators (numpy), the frozen scorers, the run outputs, and `reproduce_numbers.py`, which prints
   every number in the paper.

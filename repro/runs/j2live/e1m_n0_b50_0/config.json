@@ -1,0 +1,34 @@
+{
+ "exp": "E1m",
+ "arm": "n0",
+ "tags": [
+  "_b50s00",
+  "_b50s01",
+  "_b50s02",
+  "_b50s03",
+  "_b50s04",
+  "_b50s05",
+  "_b50s06",
+  "_b50s07",
+  "_b50s08",
+  "_b50s09"
+ ],
+ "gens": 400,
+ "code_crc32": 791478167,
+ "consts": {
+  "SENDER": "none",
+  "DEC": "-",
+  "KEY": 0,
+  "K": 8,
+  "S": 8,
+  "ETA": 0.02,
+  "DELTA_F": 0.5,
+  "TARGET": "own",
+  "SD_E": 0.05,
+  "SD_D": 0.02,
+  "CHANNEL": "per-trial mentor",
+  "FREQ": "trial",
+  "CONTENT": "offers"
+ },
+ "minutes": 1.276
+}
